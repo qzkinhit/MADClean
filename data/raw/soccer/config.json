@@ -1,0 +1,28 @@
+{
+ "task": "classification",
+ "label": "manager",
+ "categorical": [
+  "birthplace",
+  "city",
+  "name",
+  "position",
+  "stadium",
+  "surname",
+  "team"
+ ],
+ "nearest": true,
+ "order": [
+  "boostclean",
+  "diana",
+  "diffprep",
+  "holoclean",
+  "horizon",
+  "llm",
+  "mlimputer",
+  "saga",
+  "simpleimputer",
+  "uniclean",
+  "comet",
+  "activeclean"
+ ]
+}

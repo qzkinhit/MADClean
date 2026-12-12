@@ -1,0 +1,20 @@
+{
+ "task": "classification",
+ "label": "class",
+ "categorical": [],
+ "order": [
+  "boostclean",
+  "diana",
+  "diffprep",
+  "holoclean",
+  "horizon",
+  "learn2clean",
+  "llm",
+  "mlimputer",
+  "saga",
+  "simpleimputer",
+  "uniclean",
+  "comet",
+  "activeclean"
+ ]
+}

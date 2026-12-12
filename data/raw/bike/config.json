@@ -1,0 +1,23 @@
+{
+ "task": "regression",
+ "label": "cnt",
+ "categorical": [],
+ "order": [
+  "boostclean",
+  "diana",
+  "diffprep",
+  "holoclean",
+  "horizon",
+  "llm",
+  "mlimputer",
+  "saga",
+  "simpleimputer",
+  "uniclean",
+  "comet",
+  "activeclean"
+ ],
+ "drop": [
+  "casual",
+  "registered"
+ ]
+}

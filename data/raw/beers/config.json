@@ -1,0 +1,23 @@
+{
+ "task": "classification",
+ "label": "style",
+ "categorical": [
+  "beer_name",
+  "brewery_name",
+  "city",
+  "state"
+ ],
+ "order": [
+  "boostclean",
+  "diana",
+  "holoclean",
+  "horizon",
+  "llm",
+  "mlimputer",
+  "saga",
+  "simpleimputer",
+  "uniclean",
+  "comet",
+  "activeclean"
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "task": "regression",
+ "label": "sound_pressure_level",
+ "categorical": [],
+ "order": [
+  "boostclean",
+  "diana",
+  "diffprep",
+  "holoclean",
+  "horizon",
+  "llm",
+  "mlimputer",
+  "saga",
+  "simpleimputer",
+  "uniclean",
+  "comet",
+  "activeclean"
+ ]
+}

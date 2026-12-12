@@ -1,0 +1,81 @@
+dataset,model,method,score,trainings
+Adult,GBDT,"BoostClean, downstream model",0.8267239408090093,
+Adult,LR,"BoostClean, downstream model",0.7400127993431117,
+Adult,MLP,"BoostClean, downstream model",0.795198322968793,
+Adult,SVM,"BoostClean, downstream model",0.7377164841520658,
+Beers,GBDT,"BoostClean, downstream model",0.10377505099895272,
+Beers,LR,"BoostClean, downstream model",0.04940177469554693,
+Beers,MLP,"BoostClean, downstream model",0.058868542344064245,
+Beers,SVM,"BoostClean, downstream model",0.019322607958249628,
+Cancer,GBDT,"BoostClean, downstream model",0.9860821388816016,
+Cancer,LR,"BoostClean, downstream model",0.9791027709757731,
+Cancer,MLP,"BoostClean, downstream model",0.9838816733755165,
+Cancer,SVM,"BoostClean, downstream model",0.9876508337495618,
+Flights,GBDT,"BoostClean, downstream model",0.9902243486429585,
+Flights,LR,"BoostClean, downstream model",0.45149992179898707,
+Flights,MLP,"BoostClean, downstream model",0.8779238090357997,
+Flights,SVM,"BoostClean, downstream model",0.43192142810247286,
+HAR,GBDT,"BoostClean, downstream model",1.0,
+HAR,LR,"BoostClean, downstream model",1.0,
+HAR,MLP,"BoostClean, downstream model",1.0,
+HAR,SVM,"BoostClean, downstream model",1.0,
+Hospital,GBDT,"BoostClean, downstream model",1.0,
+Hospital,LR,"BoostClean, downstream model",0.822277931711894,
+Hospital,MLP,"BoostClean, downstream model",0.8952945628577155,
+Hospital,SVM,"BoostClean, downstream model",0.9926530612244898,
+Factory,GBDT,"BoostClean, downstream model",0.6016511952903814,
+Factory,LR,"BoostClean, downstream model",0.4515221138960053,
+Factory,MLP,"BoostClean, downstream model",0.6034138270552777,
+Factory,SVM,"BoostClean, downstream model",0.44764979918099285,
+Soccer,GBDT,"BoostClean, downstream model",1.0,
+Soccer,LR,"BoostClean, downstream model",1.0,
+Soccer,MLP,"BoostClean, downstream model",1.0,
+Soccer,SVM,"BoostClean, downstream model",1.0,
+Adult,GBDT,Column-wise search,0.8251170916248131,110 110 72 110 110 110 82 89
+Adult,LR,Column-wise search,0.7475514097274817,110 110 110 110 110 110 110 110
+Adult,MLP,Column-wise search,0.7981238791644625,110 72 110 101 72 110 83 72
+Adult,SVM,Column-wise search,0.7460054246755679,110 108 110 110 110 110 110 110
+Beers,GBDT,Column-wise search,0.10805297499022341,87 100 86 110 110 110 93 87
+Beers,LR,Column-wise search,0.040983698388432487,110 110 110 110 110 110 110 110
+Beers,MLP,Column-wise search,0.049297415275867194,110 110 81 110 110 110 110 110
+Beers,SVM,Column-wise search,0.03147489912609518,110 109 110 110 92 110 101 110
+Bike,GBDT,Column-wise search,0.8133026958244477,110 110 110 110 110 110 110 110
+Bike,LR,Column-wise search,0.36470887782580186,110 110 110 110 110 110 110 110
+Bike,MLP,Column-wise search,0.8882687606637655,110 110 110 110 110 110 110 110
+Bike,SVM,Column-wise search,0.3598884497336758,110 110 110 110 110 110 110 110
+Cancer,GBDT,Column-wise search,0.9804879568309343,110 110 110 110 110 110 110 110
+Cancer,LR,Column-wise search,0.9703051001051208,110 110 110 110 110 110 110 110
+Cancer,MLP,Column-wise search,0.9812142881382554,110 110 110 110 110 110 110 110
+Cancer,SVM,Column-wise search,0.9876508337495618,110 110 110 110 110 110 110 110
+Flights,GBDT,Column-wise search,0.9993815638352066,79 87 110 79 79 79 79 79
+Flights,LR,Column-wise search,0.4361977266302124,77 77 77 77 77 77 77 100
+Flights,MLP,Column-wise search,0.9021798311764462,110 104 79 99 110 99 110 88
+Flights,SVM,Column-wise search,0.42786043615396113,77 77 77 77 97 77 97 97
+HAR,GBDT,Column-wise search,1.0,57 57 57 57 57 57 57 57
+HAR,LR,Column-wise search,1.0,57 57 57 57 57 57 57 57
+HAR,MLP,Column-wise search,1.0,57 57 57 57 57 57 57 57
+HAR,SVM,Column-wise search,1.0,57 57 57 57 57 57 57 57
+Hospital,GBDT,Column-wise search,1.0,110 110 110 110 110 110 110 110
+Hospital,LR,Column-wise search,0.8182244785375158,110 110 110 110 110 110 110 110
+Hospital,MLP,Column-wise search,0.8954748092456121,110 110 110 110 110 110 110 110
+Hospital,SVM,Column-wise search,0.9738360305852557,110 110 110 110 110 110 110 110
+Mercedes,GBDT,Column-wise search,0.4496298837209167,110 110 110 110 110 110 110 110
+Mercedes,LR,Column-wise search,0.41218525666384725,110 110 110 110 110 110 110 110
+Mercedes,MLP,Column-wise search,0.33256149033850635,110 110 110 110 110 110 110 110
+Mercedes,SVM,Column-wise search,0.4006129133535941,110 110 110 110 110 110 110 110
+NASA,GBDT,Column-wise search,0.5498544117406566,110 104 110 110 110 110 110 110
+NASA,LR,Column-wise search,0.4864399603044443,110 110 110 110 110 110 110 110
+NASA,MLP,Column-wise search,0.8496485798955642,110 110 110 110 110 110 110 110
+NASA,SVM,Column-wise search,0.5020038999282024,110 110 110 110 110 110 110 110
+Factory,GBDT,Column-wise search,0.6048267326777736,110 110 110 110 110 110 110 110
+Factory,LR,Column-wise search,0.5796193587652797,110 110 110 110 110 110 110 110
+Factory,MLP,Column-wise search,0.6225433914509475,110 110 110 110 110 110 110 110
+Factory,SVM,Column-wise search,0.552694843252709,110 110 110 110 110 110 110 110
+Soccer,GBDT,Column-wise search,1.0,34 34 34 34 34 34 34 34
+Soccer,LR,Column-wise search,1.0,34 34 34 34 34 34 34 34
+Soccer,MLP,Column-wise search,1.0,34 34 34 34 34 34 34 34
+Soccer,SVM,Column-wise search,1.0,34 34 34 34 34 34 34 34
+Soil,GBDT,Column-wise search,0.8833562490249545,110 110 110 110 110 110 110 110
+Soil,LR,Column-wise search,0.7911894704294266,110 110 110 110 110 110 110 110
+Soil,MLP,Column-wise search,0.7069746743782218,110 110 110 110 110 110 110 110
+Soil,SVM,Column-wise search,0.6874788701892776,110 110 110 110 110 110 110 110

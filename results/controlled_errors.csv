@@ -1,0 +1,541 @@
+dataset,error,rate,method,metric,score,runs
+Adult,random,10,MADClean-RL,F1,0.6715449817176267,3
+Adult,random,10,Dirty table,F1,0.6695092477037559,3
+Adult,random,10,Clean table,F1,0.6709870645267135,3
+Adult,random,10,MADClean-appr,F1,0.6717853867855182,3
+Adult,random,10,MADClean,F1,0.6717853867855182,3
+Adult,random,10,BoostClean,F1,0.6695092477037559,3
+Adult,random,10,ActiveClean,F1,0.6690032447724255,3
+Adult,random,10,Comet,F1,0.6695092477037559,3
+Adult,random,10,Raha+Baran,F1,0.666621638789984,3
+Adult,random,15,MADClean-RL,F1,0.6722585561341964,3
+Adult,random,15,Dirty table,F1,0.6684573982487177,3
+Adult,random,15,Clean table,F1,0.6709870645267135,3
+Adult,random,15,MADClean-appr,F1,0.6708322874313325,3
+Adult,random,15,MADClean,F1,0.6708322874313325,3
+Adult,random,15,BoostClean,F1,0.6684573982487177,3
+Adult,random,15,ActiveClean,F1,0.6684573982487177,3
+Adult,random,15,Comet,F1,0.6684573982487177,3
+Adult,random,15,Raha+Baran,F1,0.6643299245988191,3
+Adult,random,20,MADClean-RL,F1,0.6803748859379256,3
+Adult,random,20,Dirty table,F1,0.6685429816018172,3
+Adult,random,20,Clean table,F1,0.6709870645267135,3
+Adult,random,20,MADClean-appr,F1,0.6717299155740405,3
+Adult,random,20,MADClean,F1,0.6717299155740405,3
+Adult,random,20,BoostClean,F1,0.6685429816018172,3
+Adult,random,20,ActiveClean,F1,0.6695027270166207,3
+Adult,random,20,Comet,F1,0.6685429816018172,3
+Adult,random,20,Raha+Baran,F1,0.6648319640396729,3
+Adult,random,25,MADClean-RL,F1,0.6775708050265489,3
+Adult,random,25,Dirty table,F1,0.668133003323191,3
+Adult,random,25,Clean table,F1,0.6709870645267135,3
+Adult,random,25,MADClean-appr,F1,0.6714863329327864,3
+Adult,random,25,MADClean,F1,0.6723730680995379,3
+Adult,random,25,BoostClean,F1,0.668133003323191,3
+Adult,random,25,ActiveClean,F1,0.6681792376679704,3
+Adult,random,25,Comet,F1,0.668133003323191,3
+Adult,random,25,Raha+Baran,F1,0.6667108913934512,3
+Adult,random,5,MADClean-RL,F1,0.6711588741151825,3
+Adult,random,5,Dirty table,F1,0.6698368062858147,3
+Adult,random,5,Clean table,F1,0.6709870645267135,3
+Adult,random,5,MADClean,F1,0.6705525467451499,3
+Adult,random,5,MADClean-appr,F1,0.6705525467451499,3
+Adult,random,5,BoostClean,F1,0.6698368062858147,3
+Adult,random,5,ActiveClean,F1,0.6703941392719569,3
+Adult,random,5,Comet,F1,0.6698368062858147,3
+Adult,random,5,Raha+Baran,F1,0.6685215547392978,3
+Adult,systematic,10,MADClean-appr,F1,0.6744175603815711,3
+Adult,systematic,10,Dirty table,F1,0.6722153051943615,3
+Adult,systematic,10,Clean table,F1,0.6709870645267135,3
+Adult,systematic,10,MADClean,F1,0.6744175603815711,3
+Adult,systematic,10,MADClean-RL,F1,0.6742199538655549,3
+Adult,systematic,10,BoostClean,F1,0.6686954863624707,3
+Adult,systematic,10,ActiveClean,F1,0.6722153051943615,3
+Adult,systematic,10,Comet,F1,0.6722153051943615,3
+Adult,systematic,10,Raha+Baran,F1,0.6709870645267135,3
+Adult,systematic,15,MADClean-appr,F1,0.6689536257881358,3
+Adult,systematic,15,Dirty table,F1,0.6678293468226987,3
+Adult,systematic,15,Clean table,F1,0.6709870645267135,3
+Adult,systematic,15,MADClean-RL,F1,0.6666277320713697,3
+Adult,systematic,15,MADClean,F1,0.664667470301969,3
+Adult,systematic,15,BoostClean,F1,0.6692009662239747,3
+Adult,systematic,15,ActiveClean,F1,0.6707592890051995,3
+Adult,systematic,15,Comet,F1,0.6709870645267135,3
+Adult,systematic,15,Raha+Baran,F1,0.6709870645267135,3
+Adult,systematic,20,MADClean,F1,0.6730006098598603,3
+Adult,systematic,20,Dirty table,F1,0.6672684570822308,3
+Adult,systematic,20,Clean table,F1,0.6709870645267135,3
+Adult,systematic,20,MADClean-RL,F1,0.6687059882607403,3
+Adult,systematic,20,MADClean-appr,F1,0.6730006098598603,3
+Adult,systematic,20,BoostClean,F1,0.6694148593827881,3
+Adult,systematic,20,ActiveClean,F1,0.6704640288565343,3
+Adult,systematic,20,Comet,F1,0.6709870645267135,3
+Adult,systematic,20,Raha+Baran,F1,0.6709870645267135,3
+Adult,systematic,25,MADClean-appr,F1,0.6669496749736504,3
+Adult,systematic,25,Dirty table,F1,0.6696550590156467,3
+Adult,systematic,25,Clean table,F1,0.6709870645267135,3
+Adult,systematic,25,MADClean,F1,0.6675383127972845,3
+Adult,systematic,25,MADClean-RL,F1,0.6717551069210085,3
+Adult,systematic,25,BoostClean,F1,0.6690324773333333,3
+Adult,systematic,25,ActiveClean,F1,0.6686861720622717,3
+Adult,systematic,25,Comet,F1,0.6709870645267135,3
+Adult,systematic,25,Raha+Baran,F1,0.6709870645267135,3
+Adult,systematic,5,MADClean,F1,0.6668296034060038,3
+Adult,systematic,5,Dirty table,F1,0.673388216870534,3
+Adult,systematic,5,Clean table,F1,0.6709870645267135,3
+Adult,systematic,5,MADClean-appr,F1,0.6697942377513947,3
+Adult,systematic,5,MADClean-RL,F1,0.6668296034060038,3
+Adult,systematic,5,BoostClean,F1,0.6707290926509732,3
+Adult,systematic,5,ActiveClean,F1,0.673388216870534,3
+Adult,systematic,5,Comet,F1,0.673388216870534,3
+Adult,systematic,5,Raha+Baran,F1,0.6709870645267135,3
+Cancer,random,10,MADClean-RL,F1,0.9506897222627771,3
+Cancer,random,10,Dirty table,F1,0.854326078588972,3
+Cancer,random,10,Clean table,F1,0.9470850324780112,3
+Cancer,random,10,MADClean,F1,0.9531972860328892,3
+Cancer,random,10,MADClean-appr,F1,0.9531972860328892,3
+Cancer,random,10,BoostClean,F1,0.854326078588972,3
+Cancer,random,10,ActiveClean,F1,0.8911047669866109,3
+Cancer,random,10,Comet,F1,0.8980030569916164,3
+Cancer,random,10,Raha+Baran,F1,0.9017245260398014,3
+Cancer,random,15,MADClean-RL,F1,0.9479232311045224,3
+Cancer,random,15,Dirty table,F1,0.8506757914281103,3
+Cancer,random,15,Clean table,F1,0.9470850324780112,3
+Cancer,random,15,MADClean-appr,F1,0.9453444565906252,3
+Cancer,random,15,MADClean,F1,0.9459762565760896,3
+Cancer,random,15,BoostClean,F1,0.8506757914281103,3
+Cancer,random,15,ActiveClean,F1,0.8987595677429434,3
+Cancer,random,15,Comet,F1,0.8672608257091418,3
+Cancer,random,15,Raha+Baran,F1,0.8987595677429434,3
+Cancer,random,20,MADClean,F1,0.9422311437808498,3
+Cancer,random,20,Dirty table,F1,0.8582389505416189,3
+Cancer,random,20,Clean table,F1,0.9470850324780112,3
+Cancer,random,20,MADClean-RL,F1,0.9474389304995179,3
+Cancer,random,20,MADClean-appr,F1,0.9462152536956975,3
+Cancer,random,20,BoostClean,F1,0.8582389505416189,3
+Cancer,random,20,ActiveClean,F1,0.8721098409346101,3
+Cancer,random,20,Comet,F1,0.8572286703598184,3
+Cancer,random,20,Raha+Baran,F1,0.871022083499014,3
+Cancer,random,25,MADClean,F1,0.9399656336304734,3
+Cancer,random,25,Dirty table,F1,0.8477490825107403,3
+Cancer,random,25,Clean table,F1,0.9470850324780112,3
+Cancer,random,25,MADClean-RL,F1,0.9461477538465494,3
+Cancer,random,25,MADClean-appr,F1,0.9399656336304734,3
+Cancer,random,25,BoostClean,F1,0.8477490825107403,3
+Cancer,random,25,ActiveClean,F1,0.9204033984635127,3
+Cancer,random,25,Comet,F1,0.8549947003793865,3
+Cancer,random,25,Raha+Baran,F1,0.9204033984635127,3
+Cancer,random,5,MADClean-appr,F1,0.9397111828959556,3
+Cancer,random,5,Dirty table,F1,0.8820932066864343,3
+Cancer,random,5,Clean table,F1,0.9470850324780112,3
+Cancer,random,5,MADClean,F1,0.9397111828959557,3
+Cancer,random,5,MADClean-RL,F1,0.9469140291348381,3
+Cancer,random,5,BoostClean,F1,0.8820932066864343,3
+Cancer,random,5,ActiveClean,F1,0.925184343882818,3
+Cancer,random,5,Comet,F1,0.925184343882818,3
+Cancer,random,5,Raha+Baran,F1,0.925184343882818,3
+Cancer,systematic,10,MADClean-RL,F1,0.9677465660410961,3
+Cancer,systematic,10,Dirty table,F1,0.9472803606807935,3
+Cancer,systematic,10,Clean table,F1,0.9470850324780112,3
+Cancer,systematic,10,MADClean,F1,0.9601830440091309,3
+Cancer,systematic,10,MADClean-appr,F1,0.9601830440091309,3
+Cancer,systematic,10,BoostClean,F1,0.9472803606807935,3
+Cancer,systematic,10,ActiveClean,F1,0.9480427043510149,3
+Cancer,systematic,10,Comet,F1,0.9480427043510149,3
+Cancer,systematic,10,Raha+Baran,F1,0.9480427043510149,3
+Cancer,systematic,15,MADClean,F1,0.9381987713400036,3
+Cancer,systematic,15,Dirty table,F1,0.9433652496163075,3
+Cancer,systematic,15,Clean table,F1,0.9470850324780112,3
+Cancer,systematic,15,MADClean-RL,F1,0.9398310570448771,3
+Cancer,systematic,15,MADClean-appr,F1,0.9381987713400036,3
+Cancer,systematic,15,BoostClean,F1,0.9433652496163075,3
+Cancer,systematic,15,ActiveClean,F1,0.9466947483057034,3
+Cancer,systematic,15,Comet,F1,0.9466947483057034,3
+Cancer,systematic,15,Raha+Baran,F1,0.9472766659993229,3
+Cancer,systematic,20,MADClean,F1,0.9528941936891687,3
+Cancer,systematic,20,Dirty table,F1,0.9477734682590099,3
+Cancer,systematic,20,Clean table,F1,0.9470850324780112,3
+Cancer,systematic,20,MADClean-RL,F1,0.9470205090104401,3
+Cancer,systematic,20,MADClean-appr,F1,0.9528941936891687,3
+Cancer,systematic,20,BoostClean,F1,0.9477734682590099,3
+Cancer,systematic,20,ActiveClean,F1,0.9477734682590099,3
+Cancer,systematic,20,Comet,F1,0.9477734682590099,3
+Cancer,systematic,20,Raha+Baran,F1,0.9483442780423137,3
+Cancer,systematic,25,MADClean-RL,F1,0.9448588601911201,3
+Cancer,systematic,25,Dirty table,F1,0.9515841256377016,3
+Cancer,systematic,25,Clean table,F1,0.9470850324780112,3
+Cancer,systematic,25,MADClean-appr,F1,0.9460576189379145,3
+Cancer,systematic,25,MADClean,F1,0.9460576189379145,3
+Cancer,systematic,25,BoostClean,F1,0.9515841256377016,3
+Cancer,systematic,25,ActiveClean,F1,0.9515841256377016,3
+Cancer,systematic,25,Comet,F1,0.9515841256377016,3
+Cancer,systematic,25,Raha+Baran,F1,0.9449541936077027,3
+Cancer,systematic,5,MADClean-appr,F1,0.955820629512206,3
+Cancer,systematic,5,Dirty table,F1,0.9454093920747314,3
+Cancer,systematic,5,Clean table,F1,0.9470850324780112,3
+Cancer,systematic,5,MADClean,F1,0.955820629512206,3
+Cancer,systematic,5,MADClean-RL,F1,0.9560040084756612,3
+Cancer,systematic,5,BoostClean,F1,0.9454093920747314,3
+Cancer,systematic,5,ActiveClean,F1,0.9465264856769179,3
+Cancer,systematic,5,Comet,F1,0.9465264856769179,3
+Cancer,systematic,5,Raha+Baran,F1,0.9440003182405537,3
+NASA,random,10,MADClean-appr,MSE,0.5295376993861943,3
+NASA,random,10,Dirty table,MSE,1.0153384948530695,3
+NASA,random,10,Clean table,MSE,0.4914654283383458,3
+NASA,random,10,MADClean,MSE,0.5351540220288813,3
+NASA,random,10,MADClean-RL,MSE,0.5013839568546723,3
+NASA,random,10,BoostClean,MSE,1.0153384948530695,3
+NASA,random,10,ActiveClean,MSE,0.7210336380521256,3
+NASA,random,10,Comet,MSE,0.7210336380521256,3
+NASA,random,10,Raha+Baran,MSE,0.7210336380521256,3
+NASA,random,15,MADClean-appr,MSE,0.5020708218719527,3
+NASA,random,15,Dirty table,MSE,1.0211352846267356,3
+NASA,random,15,Clean table,MSE,0.4914654283383458,3
+NASA,random,15,MADClean-RL,MSE,0.5056979240672589,3
+NASA,random,15,MADClean,MSE,0.5020708218719527,3
+NASA,random,15,BoostClean,MSE,1.0211352846267356,3
+NASA,random,15,ActiveClean,MSE,0.6993686250178021,3
+NASA,random,15,Comet,MSE,0.6989772725939182,3
+NASA,random,15,Raha+Baran,MSE,0.6993686250178021,3
+NASA,random,20,MADClean,MSE,0.49324121213031624,3
+NASA,random,20,Dirty table,MSE,1.025079424571025,3
+NASA,random,20,Clean table,MSE,0.4914654283383458,3
+NASA,random,20,MADClean-appr,MSE,0.4932412121303163,3
+NASA,random,20,MADClean-RL,MSE,0.5054291170229354,3
+NASA,random,20,BoostClean,MSE,1.025079424571025,3
+NASA,random,20,ActiveClean,MSE,0.7847620035687237,3
+NASA,random,20,Comet,MSE,0.8806606594765963,3
+NASA,random,20,Raha+Baran,MSE,0.7847620035687237,3
+NASA,random,25,MADClean,MSE,0.4925599772816886,3
+NASA,random,25,Dirty table,MSE,1.0361388616858462,3
+NASA,random,25,Clean table,MSE,0.4914654283383458,3
+NASA,random,25,MADClean-appr,MSE,0.4925599772816886,3
+NASA,random,25,MADClean-RL,MSE,0.5131050975048037,3
+NASA,random,25,BoostClean,MSE,1.0361388616858462,3
+NASA,random,25,ActiveClean,MSE,0.8297234447376596,3
+NASA,random,25,Comet,MSE,0.7859406951753574,3
+NASA,random,25,Raha+Baran,MSE,0.8297234447376596,3
+NASA,random,5,MADClean-appr,MSE,0.5810251373721228,3
+NASA,random,5,Dirty table,MSE,0.9992843508540554,3
+NASA,random,5,Clean table,MSE,0.4914654283383458,3
+NASA,random,5,MADClean-RL,MSE,0.5045901127226907,3
+NASA,random,5,MADClean,MSE,0.5617343613144933,3
+NASA,random,5,BoostClean,MSE,0.9992843508540554,3
+NASA,random,5,ActiveClean,MSE,0.5001227577058912,3
+NASA,random,5,Comet,MSE,0.5001227577058912,3
+NASA,random,5,Raha+Baran,MSE,0.5001227577058912,3
+NASA,systematic,10,MADClean,MSE,0.5893653678482633,3
+NASA,systematic,10,Dirty table,MSE,0.7332688322232045,3
+NASA,systematic,10,Clean table,MSE,0.4914654283383458,3
+NASA,systematic,10,MADClean-RL,MSE,0.5084620596216883,3
+NASA,systematic,10,MADClean-appr,MSE,0.5893653678482633,3
+NASA,systematic,10,BoostClean,MSE,0.7332688322232045,3
+NASA,systematic,10,ActiveClean,MSE,0.5755431389500022,3
+NASA,systematic,10,Comet,MSE,0.5723612679864254,3
+NASA,systematic,10,Raha+Baran,MSE,0.5723612679864254,3
+NASA,systematic,15,MADClean-appr,MSE,0.5530535861322184,3
+NASA,systematic,15,Dirty table,MSE,0.9297229245117361,3
+NASA,systematic,15,Clean table,MSE,0.4914654283383458,3
+NASA,systematic,15,MADClean,MSE,0.5443101398121087,3
+NASA,systematic,15,MADClean-RL,MSE,0.5098147477765002,3
+NASA,systematic,15,BoostClean,MSE,0.9297229245117361,3
+NASA,systematic,15,ActiveClean,MSE,0.8469795296801214,3
+NASA,systematic,15,Comet,MSE,0.8317735439530308,3
+NASA,systematic,15,Raha+Baran,MSE,0.8317735439530308,3
+NASA,systematic,20,MADClean-RL,MSE,0.5247007591415463,3
+NASA,systematic,20,Dirty table,MSE,1.3383516705012397,3
+NASA,systematic,20,Clean table,MSE,0.4914654283383458,3
+NASA,systematic,20,MADClean,MSE,0.5667190926315555,3
+NASA,systematic,20,MADClean-appr,MSE,0.5310573634585104,3
+NASA,systematic,20,BoostClean,MSE,1.3383516705012397,3
+NASA,systematic,20,ActiveClean,MSE,0.9730265322217302,3
+NASA,systematic,20,Comet,MSE,0.9501941813415166,3
+NASA,systematic,20,Raha+Baran,MSE,0.9501941813415166,3
+NASA,systematic,25,MADClean-RL,MSE,0.5262895840202854,3
+NASA,systematic,25,Dirty table,MSE,1.920699921290452,3
+NASA,systematic,25,Clean table,MSE,0.4914654283383458,3
+NASA,systematic,25,MADClean-appr,MSE,0.5894100745715334,3
+NASA,systematic,25,MADClean,MSE,0.5894100745715334,3
+NASA,systematic,25,BoostClean,MSE,1.920699921290452,3
+NASA,systematic,25,ActiveClean,MSE,1.1416775262109542,3
+NASA,systematic,25,Comet,MSE,1.0965490008144858,3
+NASA,systematic,25,Raha+Baran,MSE,1.0965490008144858,3
+NASA,systematic,5,MADClean-appr,MSE,0.5893653678482633,3
+NASA,systematic,5,Dirty table,MSE,0.5789890234715742,3
+NASA,systematic,5,Clean table,MSE,0.4914654283383458,3
+NASA,systematic,5,MADClean,MSE,0.5893653678482633,3
+NASA,systematic,5,MADClean-RL,MSE,0.5062583138923774,3
+NASA,systematic,5,BoostClean,MSE,0.5789890234715742,3
+NASA,systematic,5,ActiveClean,MSE,0.5423399836299034,3
+NASA,systematic,5,Comet,MSE,0.5421036158626779,3
+NASA,systematic,5,Raha+Baran,MSE,0.5421036158626779,3
+Skin,random,10,MADClean-appr,F1,0.8711792896277808,1
+Skin,random,10,Dirty table,F1,0.8704784979615816,1
+Skin,random,10,Clean table,F1,0.8572865475803013,1
+Skin,random,10,MADClean,F1,0.8711792896277808,1
+Skin,random,10,MADClean-RL,F1,0.8822585629342181,1
+Skin,random,10,BoostClean,F1,0.8713311798803387,1
+Skin,random,10,ActiveClean,F1,0.8704784979615816,1
+Skin,random,10,Comet,F1,0.8704784979615816,1
+Skin,random,10,Raha+Baran,F1,0.8640908999857576,1
+Skin,random,15,MADClean,F1,0.8729768458743087,1
+Skin,random,15,Dirty table,F1,0.8716912724973289,1
+Skin,random,15,Clean table,F1,0.8572865475803013,1
+Skin,random,15,MADClean-RL,F1,0.8822536809453849,1
+Skin,random,15,MADClean-appr,F1,0.8729768458743087,1
+Skin,random,15,BoostClean,F1,0.8712779009967545,1
+Skin,random,15,ActiveClean,F1,0.8716912724973289,1
+Skin,random,15,Comet,F1,0.8716912724973289,1
+Skin,random,15,Raha+Baran,F1,0.8651590471515439,1
+Skin,random,20,MADClean-appr,F1,0.8732937901938755,1
+Skin,random,20,Dirty table,F1,0.8714938315664098,1
+Skin,random,20,Clean table,F1,0.8572865475803013,1
+Skin,random,20,MADClean,F1,0.8732937901938755,1
+Skin,random,20,MADClean-RL,F1,0.874361695078069,1
+Skin,random,20,BoostClean,F1,0.8714938315664098,1
+Skin,random,20,ActiveClean,F1,0.8714938315664098,1
+Skin,random,20,Comet,F1,0.8714938315664098,1
+Skin,random,20,Raha+Baran,F1,0.8686416663107905,1
+Skin,random,25,MADClean,F1,0.8726384010085639,1
+Skin,random,25,Dirty table,F1,0.8713610231441767,1
+Skin,random,25,Clean table,F1,0.8572865475803013,1
+Skin,random,25,MADClean-RL,F1,0.8733855756061515,1
+Skin,random,25,MADClean-appr,F1,0.8726384010085639,1
+Skin,random,25,BoostClean,F1,0.8713610231441767,1
+Skin,random,25,ActiveClean,F1,0.8713610231441767,1
+Skin,random,25,Comet,F1,0.8713610231441767,1
+Skin,random,25,Raha+Baran,F1,0.8663725771357105,1
+Skin,random,5,MADClean-appr,F1,0.8743957598207547,1
+Skin,random,5,Dirty table,F1,0.8700464876003187,1
+Skin,random,5,Clean table,F1,0.8572865475803013,1
+Skin,random,5,MADClean,F1,0.8743957598207547,1
+Skin,random,5,MADClean-RL,F1,0.8743957598207547,1
+Skin,random,5,BoostClean,F1,0.8700464876003187,1
+Skin,random,5,ActiveClean,F1,0.8700464876003187,1
+Skin,random,5,Comet,F1,0.8700464876003187,1
+Skin,random,5,Raha+Baran,F1,0.8547386698310048,1
+Skin,systematic,10,MADClean-appr,F1,0.8690623769600799,1
+Skin,systematic,10,Dirty table,F1,0.8512769401923123,1
+Skin,systematic,10,Clean table,F1,0.8572865475803013,1
+Skin,systematic,10,MADClean,F1,0.8688447435557147,1
+Skin,systematic,10,MADClean-RL,F1,0.8750031491696937,1
+Skin,systematic,10,BoostClean,F1,0.8509120899153584,1
+Skin,systematic,10,ActiveClean,F1,0.8512769401923123,1
+Skin,systematic,10,Comet,F1,0.8512769401923123,1
+Skin,systematic,10,Raha+Baran,F1,0.8479414685688245,1
+Skin,systematic,15,MADClean-appr,F1,0.8576796899603865,1
+Skin,systematic,15,Dirty table,F1,0.8496207357140791,1
+Skin,systematic,15,Clean table,F1,0.8572865475803013,1
+Skin,systematic,15,MADClean,F1,0.8576796899603865,1
+Skin,systematic,15,MADClean-RL,F1,0.8848932596432192,1
+Skin,systematic,15,BoostClean,F1,0.8494777636264524,1
+Skin,systematic,15,ActiveClean,F1,0.8496207357140791,1
+Skin,systematic,15,Comet,F1,0.8496207357140791,1
+Skin,systematic,15,Raha+Baran,F1,0.8484163784977925,1
+Skin,systematic,20,MADClean,F1,0.8795631475372561,1
+Skin,systematic,20,Dirty table,F1,0.8332086447861081,1
+Skin,systematic,20,Clean table,F1,0.8572865475803013,1
+Skin,systematic,20,MADClean-appr,F1,0.8789022066923396,1
+Skin,systematic,20,MADClean-RL,F1,0.8803985496363183,1
+Skin,systematic,20,BoostClean,F1,0.8339965156078161,1
+Skin,systematic,20,ActiveClean,F1,0.8333812374912255,1
+Skin,systematic,20,Comet,F1,0.8349021093925821,1
+Skin,systematic,20,Raha+Baran,F1,0.8349021093925821,1
+Skin,systematic,25,MADClean,F1,0.8470689970962697,1
+Skin,systematic,25,Dirty table,F1,0.8338615868568202,1
+Skin,systematic,25,Clean table,F1,0.8572865475803013,1
+Skin,systematic,25,MADClean-RL,F1,0.8543343415369349,1
+Skin,systematic,25,MADClean-appr,F1,0.8470689970962697,1
+Skin,systematic,25,BoostClean,F1,0.8336759072972029,1
+Skin,systematic,25,ActiveClean,F1,0.8344761572747944,1
+Skin,systematic,25,Comet,F1,0.8405304076040444,1
+Skin,systematic,25,Raha+Baran,F1,0.8405304076040444,1
+Skin,systematic,5,MADClean-appr,F1,0.8703130593605273,1
+Skin,systematic,5,Dirty table,F1,0.8477701038529522,1
+Skin,systematic,5,Clean table,F1,0.8572865475803013,1
+Skin,systematic,5,MADClean-RL,F1,0.8756118047041794,1
+Skin,systematic,5,MADClean,F1,0.8702132041734773,1
+Skin,systematic,5,BoostClean,F1,0.8469558593053703,1
+Skin,systematic,5,ActiveClean,F1,0.8461829393863798,1
+Skin,systematic,5,Comet,F1,0.8529768302784274,1
+Skin,systematic,5,Raha+Baran,F1,0.8529768302784274,1
+Factory,random,10,MADClean-RL,F1,0.42390862529604934,3
+Factory,random,10,Dirty table,F1,0.4222191872088699,3
+Factory,random,10,Clean table,F1,0.4052006538825032,3
+Factory,random,10,MADClean,F1,0.4199839339035681,3
+Factory,random,10,MADClean-appr,F1,0.4199839339035681,3
+Factory,random,10,BoostClean,F1,0.4222191872088699,3
+Factory,random,10,ActiveClean,F1,0.4222191872088699,3
+Factory,random,10,Comet,F1,0.4222191872088699,3
+Factory,random,10,Raha+Baran,F1,0.4124534535605681,3
+Factory,random,15,MADClean,F1,0.42657535706637456,3
+Factory,random,15,Dirty table,F1,0.42704275724827917,3
+Factory,random,15,Clean table,F1,0.4052006538825032,3
+Factory,random,15,MADClean-appr,F1,0.4265753570663746,3
+Factory,random,15,MADClean-RL,F1,0.4262327449383699,3
+Factory,random,15,BoostClean,F1,0.42704275724827917,3
+Factory,random,15,ActiveClean,F1,0.42704275724827917,3
+Factory,random,15,Comet,F1,0.42704275724827917,3
+Factory,random,15,Raha+Baran,F1,0.41605880785211613,3
+Factory,random,20,MADClean-appr,F1,0.42753105896298393,3
+Factory,random,20,Dirty table,F1,0.42527512345223967,3
+Factory,random,20,Clean table,F1,0.4052006538825032,3
+Factory,random,20,MADClean,F1,0.4273115494929299,3
+Factory,random,20,MADClean-RL,F1,0.4256870170331088,3
+Factory,random,20,BoostClean,F1,0.4252751234522398,3
+Factory,random,20,ActiveClean,F1,0.4252751234522398,3
+Factory,random,20,Comet,F1,0.4252751234522398,3
+Factory,random,20,Raha+Baran,F1,0.41686170930051186,3
+Factory,random,25,MADClean-appr,F1,0.42756795231858485,3
+Factory,random,25,Dirty table,F1,0.42827936732056476,3
+Factory,random,25,Clean table,F1,0.4052006538825032,3
+Factory,random,25,MADClean-RL,F1,0.42995733444179596,3
+Factory,random,25,MADClean,F1,0.42756795231858485,3
+Factory,random,25,BoostClean,F1,0.42827936732056476,3
+Factory,random,25,ActiveClean,F1,0.42827936732056476,3
+Factory,random,25,Comet,F1,0.42827936732056476,3
+Factory,random,25,Raha+Baran,F1,0.41215493529412983,3
+Factory,random,5,MADClean,F1,0.4183016858433011,3
+Factory,random,5,Dirty table,F1,0.41759311254761006,3
+Factory,random,5,Clean table,F1,0.4052006538825032,3
+Factory,random,5,MADClean-appr,F1,0.4183016858433011,3
+Factory,random,5,MADClean-RL,F1,0.4151644974176696,3
+Factory,random,5,BoostClean,F1,0.41759311254761006,3
+Factory,random,5,ActiveClean,F1,0.41759311254761006,3
+Factory,random,5,Comet,F1,0.41759311254761006,3
+Factory,random,5,Raha+Baran,F1,0.40592408404917285,3
+Factory,systematic,10,MADClean-appr,F1,0.39966417427282974,3
+Factory,systematic,10,Dirty table,F1,0.39966417427282974,3
+Factory,systematic,10,Clean table,F1,0.4052006538825032,3
+Factory,systematic,10,MADClean-RL,F1,0.4127052997888343,3
+Factory,systematic,10,MADClean,F1,0.3988884273179482,3
+Factory,systematic,10,BoostClean,F1,0.39966417427282974,3
+Factory,systematic,10,ActiveClean,F1,0.3949629473912326,3
+Factory,systematic,10,Comet,F1,0.405162457765679,3
+Factory,systematic,10,Raha+Baran,F1,0.405162457765679,3
+Factory,systematic,15,MADClean-RL,F1,0.3992150550971838,3
+Factory,systematic,15,Dirty table,F1,0.393630869455938,3
+Factory,systematic,15,Clean table,F1,0.4052006538825032,3
+Factory,systematic,15,MADClean-appr,F1,0.393630869455938,3
+Factory,systematic,15,MADClean,F1,0.393630869455938,3
+Factory,systematic,15,BoostClean,F1,0.393630869455938,3
+Factory,systematic,15,ActiveClean,F1,0.4018314330673369,3
+Factory,systematic,15,Comet,F1,0.39911194255508237,3
+Factory,systematic,15,Raha+Baran,F1,0.39911194255508237,3
+Factory,systematic,20,MADClean,F1,0.40766220907596856,3
+Factory,systematic,20,Dirty table,F1,0.40433999411971655,3
+Factory,systematic,20,Clean table,F1,0.4052006538825032,3
+Factory,systematic,20,MADClean-appr,F1,0.40766220907596856,3
+Factory,systematic,20,MADClean-RL,F1,0.4108237435270614,3
+Factory,systematic,20,BoostClean,F1,0.40433999411971655,3
+Factory,systematic,20,ActiveClean,F1,0.40433999411971655,3
+Factory,systematic,20,Comet,F1,0.40433999411971655,3
+Factory,systematic,20,Raha+Baran,F1,0.3976743563054661,3
+Factory,systematic,25,MADClean-appr,F1,0.4125768474335752,3
+Factory,systematic,25,Dirty table,F1,0.41051675386729886,3
+Factory,systematic,25,Clean table,F1,0.4052006538825032,3
+Factory,systematic,25,MADClean-RL,F1,0.4213001381197737,3
+Factory,systematic,25,MADClean,F1,0.4125768474335752,3
+Factory,systematic,25,BoostClean,F1,0.41051675386729886,3
+Factory,systematic,25,ActiveClean,F1,0.41051675386729886,3
+Factory,systematic,25,Comet,F1,0.41051675386729886,3
+Factory,systematic,25,Raha+Baran,F1,0.40046992180517166,3
+Factory,systematic,5,MADClean-appr,F1,0.41706040301981573,3
+Factory,systematic,5,Dirty table,F1,0.3983744721371502,3
+Factory,systematic,5,Clean table,F1,0.4052006538825032,3
+Factory,systematic,5,MADClean,F1,0.42493473129889425,3
+Factory,systematic,5,MADClean-RL,F1,0.41257327837280405,3
+Factory,systematic,5,BoostClean,F1,0.3983744721371502,3
+Factory,systematic,5,ActiveClean,F1,0.39810065027892044,3
+Factory,systematic,5,Comet,F1,0.40434429032390923,3
+Factory,systematic,5,Raha+Baran,F1,0.4043442903239092,3
+Soil,random,10,MADClean,MSE,0.0476404439251738,3
+Soil,random,10,Dirty table,MSE,0.04767138662788106,3
+Soil,random,10,Clean table,MSE,0.04063095919459053,3
+Soil,random,10,MADClean-appr,MSE,0.04942329102756782,3
+Soil,random,10,MADClean-RL,MSE,0.04613477294606296,3
+Soil,random,10,BoostClean,MSE,0.04767138662788106,3
+Soil,random,10,ActiveClean,MSE,0.044440393458586996,3
+Soil,random,10,Comet,MSE,0.048546652384671686,3
+Soil,random,10,Raha+Baran,MSE,0.04540528675424554,3
+Soil,random,15,MADClean,MSE,0.047697071423551986,3
+Soil,random,15,Dirty table,MSE,0.049869157723473306,3
+Soil,random,15,Clean table,MSE,0.04063095919459053,3
+Soil,random,15,MADClean-appr,MSE,0.047697071423551986,3
+Soil,random,15,MADClean-RL,MSE,0.04246551485124442,3
+Soil,random,15,BoostClean,MSE,0.049869157723473306,3
+Soil,random,15,ActiveClean,MSE,0.046505150820800874,3
+Soil,random,15,Comet,MSE,0.04854046592902104,3
+Soil,random,15,Raha+Baran,MSE,0.05554671206202697,3
+Soil,random,20,MADClean-appr,MSE,0.04268339876366597,3
+Soil,random,20,Dirty table,MSE,0.054363999057418295,3
+Soil,random,20,Clean table,MSE,0.04063095919459053,3
+Soil,random,20,MADClean,MSE,0.04268339876366597,3
+Soil,random,20,MADClean-RL,MSE,0.041340343953252444,3
+Soil,random,20,BoostClean,MSE,0.054363999057418295,3
+Soil,random,20,ActiveClean,MSE,0.04323448420145115,3
+Soil,random,20,Comet,MSE,0.05237394138697778,3
+Soil,random,20,Raha+Baran,MSE,0.04323448420145115,3
+Soil,random,25,MADClean-RL,MSE,0.03968653674264149,3
+Soil,random,25,Dirty table,MSE,0.05817335963420778,3
+Soil,random,25,Clean table,MSE,0.04063095919459053,3
+Soil,random,25,MADClean,MSE,0.04300537559796899,3
+Soil,random,25,MADClean-appr,MSE,0.04300537559796899,3
+Soil,random,25,BoostClean,MSE,0.05817335963420778,3
+Soil,random,25,ActiveClean,MSE,0.043572419854848526,3
+Soil,random,25,Comet,MSE,0.06385069338334866,3
+Soil,random,25,Raha+Baran,MSE,0.043467576993016205,3
+Soil,random,5,MADClean-appr,MSE,0.04310556228935192,3
+Soil,random,5,Dirty table,MSE,0.04524253919587523,3
+Soil,random,5,Clean table,MSE,0.04063095919459053,3
+Soil,random,5,MADClean,MSE,0.04310556228935192,3
+Soil,random,5,MADClean-RL,MSE,0.04013793950432055,3
+Soil,random,5,BoostClean,MSE,0.04524253919587524,3
+Soil,random,5,ActiveClean,MSE,0.045176603561134426,3
+Soil,random,5,Comet,MSE,0.04502783317453124,3
+Soil,random,5,Raha+Baran,MSE,0.0412356781757258,3
+Soil,systematic,10,MADClean,MSE,0.040466816843317696,3
+Soil,systematic,10,Dirty table,MSE,0.05763872183319881,3
+Soil,systematic,10,Clean table,MSE,0.04063095919459053,3
+Soil,systematic,10,MADClean-appr,MSE,0.040466816843317696,3
+Soil,systematic,10,MADClean-RL,MSE,0.04001453746556115,3
+Soil,systematic,10,BoostClean,MSE,0.049881470555615225,3
+Soil,systematic,10,ActiveClean,MSE,0.04488834773393904,3
+Soil,systematic,10,Comet,MSE,0.04488834773393904,3
+Soil,systematic,10,Raha+Baran,MSE,0.04488834773393904,3
+Soil,systematic,15,MADClean-appr,MSE,0.04080282702372282,3
+Soil,systematic,15,Dirty table,MSE,0.04075030267060872,3
+Soil,systematic,15,Clean table,MSE,0.04063095919459053,3
+Soil,systematic,15,MADClean-RL,MSE,0.04080282702372282,3
+Soil,systematic,15,MADClean,MSE,0.04080282702372282,3
+Soil,systematic,15,BoostClean,MSE,0.03853606189940302,3
+Soil,systematic,15,ActiveClean,MSE,0.040544899346144254,3
+Soil,systematic,15,Comet,MSE,0.040544899346144254,3
+Soil,systematic,15,Raha+Baran,MSE,0.04054489934614426,3
+Soil,systematic,20,MADClean,MSE,0.040291321102365316,3
+Soil,systematic,20,Dirty table,MSE,0.046535959852776566,3
+Soil,systematic,20,Clean table,MSE,0.04063095919459053,3
+Soil,systematic,20,MADClean-RL,MSE,0.041106893687713274,3
+Soil,systematic,20,MADClean-appr,MSE,0.040291321102365316,3
+Soil,systematic,20,BoostClean,MSE,0.04604967336995608,3
+Soil,systematic,20,ActiveClean,MSE,0.04362156961927408,3
+Soil,systematic,20,Comet,MSE,0.04362156961927408,3
+Soil,systematic,20,Raha+Baran,MSE,0.04362156961927408,3
+Soil,systematic,25,MADClean-RL,MSE,0.0397462745684059,3
+Soil,systematic,25,Dirty table,MSE,0.059688654842826594,3
+Soil,systematic,25,Clean table,MSE,0.04063095919459053,3
+Soil,systematic,25,MADClean,MSE,0.040698550668606545,3
+Soil,systematic,25,MADClean-appr,MSE,0.040698550668606545,3
+Soil,systematic,25,BoostClean,MSE,0.055126082877032224,3
+Soil,systematic,25,ActiveClean,MSE,0.04521774624734735,3
+Soil,systematic,25,Comet,MSE,0.04521774624734735,3
+Soil,systematic,25,Raha+Baran,MSE,0.04521774624734735,3
+Soil,systematic,5,MADClean,MSE,0.04053022844734877,3
+Soil,systematic,5,Dirty table,MSE,0.045814842934803125,3
+Soil,systematic,5,Clean table,MSE,0.04063095919459053,3
+Soil,systematic,5,MADClean-appr,MSE,0.04053022844734877,3
+Soil,systematic,5,MADClean-RL,MSE,0.039564249467517236,3
+Soil,systematic,5,BoostClean,MSE,0.042194701284185475,3
+Soil,systematic,5,ActiveClean,MSE,0.04039580250091625,3
+Soil,systematic,5,Comet,MSE,0.04039580250091625,3
+Soil,systematic,5,Raha+Baran,MSE,0.04039580250091625,3

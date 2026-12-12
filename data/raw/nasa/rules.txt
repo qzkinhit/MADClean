@@ -1,0 +1,12 @@
+[DOMAIN]
+frequency: ENUM {1000, 10000, 1250, 12500, 1600, 16000, 200, 2000, 20000, 250, 2500, 315, 3150, 400, 4000, 500, 5000, 630, 6300, 800, 8000}
+angle: FLOAT [0.0, 22.2]
+chord_length: ENUM {0.0254, 0.0508, 0.1016, 0.1524, 0.2286, 0.3048}
+velocity: ENUM {31.7, 39.6, 55.5, 71.3}
+thickness: FLOAT [0.000400682, 0.0584113]
+sound_pressure_level: FLOAT [104.5, 139.226]
+
+[FD]
+thickness => angle
+thickness => chord_length
+thickness => velocity

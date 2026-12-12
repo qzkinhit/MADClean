@@ -1,0 +1,21 @@
+part,method,value,mean score
+choice,Best cleaner,dirty tuples,0.5957176376368519
+choice,Best cleaner,0.1,0.5784073684817667
+choice,Best cleaner,0.25,0.5978465961357126
+choice,Best cleaner,0.5,0.5962173759285186
+choice,Best cleaner,1,0.5948653701135586
+sources,Best cleaner,0,0.5472708594717247
+sources,Best cleaner,3,0.5790656113249893
+sources,Best cleaner,6,0.6191653747449344
+sources,Best cleaner,9,0.634940312514673
+sources,Best cleaner,all,0.6486145860441422
+sources,MADClean,0,0.6706181268837973
+sources,MADClean,3,0.672009506562492
+sources,MADClean,6,0.6711485855912661
+sources,MADClean,9,0.6765286406593246
+sources,MADClean,all,0.6801869287940997
+sources,MADClean-RL,0,0.6750505218546566
+sources,MADClean-RL,3,0.6785831075535601
+sources,MADClean-RL,6,0.6800923380656831
+sources,MADClean-RL,9,0.6863224630595753
+sources,MADClean-RL,all,0.6843951355314438

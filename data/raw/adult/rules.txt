@@ -1,0 +1,10 @@
+[DOMAIN]
+age: INT [17, 90]
+educational_num: INT [1, 16]
+capital_gain: INT [0, 99999]
+capital_loss: INT [0, 3900]
+hours_per_week: INT [1, 99]
+income: ENUM {0, 1}
+
+[FD]
+education => educational_num

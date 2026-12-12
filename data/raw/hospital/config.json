@@ -1,0 +1,40 @@
+{
+ "task": "classification",
+ "label": "Condition",
+ "categorical": [
+  "Address1",
+  "Address2",
+  "Address3",
+  "City",
+  "CountyName",
+  "EmergencyService",
+  "HospitalName",
+  "HospitalOwner",
+  "HospitalType",
+  "MeasureCode",
+  "MeasureName",
+  "PhoneNumber",
+  "ProviderNumber",
+  "Sample",
+  "Score",
+  "State",
+  "Stateavg",
+  "ZipCode"
+ ],
+ "nearest": true,
+ "order": [
+  "boostclean",
+  "diana",
+  "diffprep",
+  "holoclean",
+  "horizon",
+  "learn2clean",
+  "llm",
+  "mlimputer",
+  "saga",
+  "simpleimputer",
+  "uniclean",
+  "comet",
+  "activeclean"
+ ]
+}

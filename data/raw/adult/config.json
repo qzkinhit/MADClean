@@ -1,0 +1,28 @@
+{
+ "task": "classification",
+ "label": "income",
+ "categorical": [
+  "education",
+  "gender",
+  "marital_status",
+  "native_country",
+  "occupation",
+  "race",
+  "relationship",
+  "workclass"
+ ],
+ "order": [
+  "boostclean",
+  "diana",
+  "diffprep",
+  "holoclean",
+  "horizon",
+  "llm",
+  "mlimputer",
+  "saga",
+  "simpleimputer",
+  "uniclean",
+  "comet",
+  "activeclean"
+ ]
+}

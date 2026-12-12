@@ -1,0 +1,6 @@
+[DOMAIN]
+X3: ENUM {a, b, c, d, e, f, g}
+X4: ENUM {d}
+X6: ENUM {a, b, c, d, e, f, g, h, i, j, k, l}
+X8: ENUM {a, b, c, d, e, f, g, h, i, j, k, l, m, n, o, p, q, r, s, t, u, v, w, x, y}
+y: FLOAT [73.45, 169.91]

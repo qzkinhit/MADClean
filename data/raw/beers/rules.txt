@@ -1,0 +1,9 @@
+[DOMAIN]
+abv: FLOAT [0.028, 0.125]
+ibu: FLOAT [5.0, 108.0]
+
+[FD]
+brewery_id => brewery_name
+brewery_id => city
+brewery_id => state
+city => state
