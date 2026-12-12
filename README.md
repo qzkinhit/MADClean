@@ -2,7 +2,7 @@
 
 MADClean cleans a training table for the model that will be trained on it. Imputers, rule engines and learned cleaners generate repairs, but no single cleaner is best for every table and every model. MADClean treats these cleaners as a query optimizer treats physical operators. For every suspicious tuple, it chooses among the repairs of all available cleaners, its own built-in repairs, the deletion of the tuple and the neutralization of an unreliable attribute. The choice maximizes the gain of the model, estimated on the representation that the model has learned, under budgets for the remaining defects, the defects in influential tuples and the number of modified cells.
 
-- Repair selection is equivalent to the three-dimensional multiple-choice knapsack problem. Linear programming duality gives every budget a price, every suspicious tuple a bill of its gain and charges, and every selection an upper bound on the optimum. However large the table is, the relaxation leaves at most three tuples undecided, so with budgets that grow with the table it is nearly tight on large tables.
+- Repair selection is equivalent to the three-dimensional multiple-choice knapsack problem. Linear programming duality gives every budget a price, every suspicious tuple a bill of its gain and charges, and every selection an upper bound on the optimum. However large the table is, the relaxation leaves at most three tuples undecided, so it becomes nearly tight as the table and its budgets grow.
 - On 12 public benchmark tables and four model families, the three solvers take the first three mean ranks among 18 methods, and a greedy selection over one million tuples takes about two seconds.
 - Built-in repairs chosen tuple by tuple already outperform the best single cleaner on average, and classifiers trained on the output of MADClean reach a higher mean F1 than those trained on the clean tables.
 
@@ -63,7 +63,7 @@ deleted = np.isnan(y_clean) & ~np.isnan(y_train)
 
 ## Tables and figures of the paper
 
-The following command renders Tables 5 to 10 as CSV files and Figures 5 to 7 as PDF files from `results/`. Ranks compare the scores as printed, with three decimals.
+The following command renders Tables 5 to 10 as CSV files and Figures 5 to 7 as PDF files from `results/`. Ranks compare the scores as printed, with three decimals. Means, wins and ranks use the unrounded scores in `benchmark_tables.csv`, and `divisions.csv` lists the score of every division with six decimals.
 
 ```sh
 python experiments/render_paper.py --output paper_artifacts
@@ -83,7 +83,10 @@ python experiments/render_paper.py --output paper_artifacts
 | Figure 7 (e) to (h) | `running_time.csv` |
 | Section 7.2, column-wise search and ensembles | `alternatives.csv`, whose column `trainings` lists the training budgets of the column-wise search, three for the published division and one for each other division. |
 | Section 7.3, accuracy of the gains | `gain_check.csv` |
+| Section 7.3, the value of mixing | `mixing.csv`, the estimated gains of MADClean and of the best single cleaner with the default budgets on the input table, and the defects that the candidate with the largest gain of every tuple would leave, relative to the dirty table |
 | Section 7.5, built-in repairs on all tasks | `builtin_repairs.csv`, and `factorial.csv` for the comparison of whole tables and tuple-by-tuple selection with built-in repairs or all cleaners |
+| Section 7.5, a small budget | `nasa_outliers.csv`, the extreme outliers of NASA and the mean R2 of the linear model when some of them are left at random |
+| Section 7.5, search length | `search_length.csv`, the validation and test MSE of MADClean-RL on NASA with 25% systematic errors after a given number of policy evaluations |
 
 ## Running the experiments
 
