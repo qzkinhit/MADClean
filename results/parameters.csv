@@ -191,243 +191,243 @@ MADClean,rho,0.0,Beers,LR,0.0349526622927815
 MADClean,rho,0.0,Cancer,GBDT,0.978961915783516
 MADClean,rho,0.0,NASA,MLP,0.7366160359650539
 MADClean-RL,rho,0.0,Soil,SVM,0.8262874254272022
-MADClean,validation,0.1,Beers,MLP,0.043035873757131964
+MADClean,validation,0.1,Beers,MLP,0.04329189271268064
 MADClean,validation,1.0,NASA,SVM,0.4422672313150962
-MADClean,validation,dirty tuples,Hospital,SVM,0.9668311996673813
+MADClean,validation,dirty tuples,Hospital,SVM,0.9732119171100785
 MADClean,validation,1.0,Flights,LR,0.451499921798987
-MADClean,validation,0.25,NASA,GBDT,0.5372327380774568
-MADClean-RL,validation,0.25,Soil,MLP,0.7878487715500376
+MADClean,validation,0.25,NASA,GBDT,0.5381810687942269
+MADClean-RL,validation,0.25,Soil,MLP,0.8309567039051059
 MADClean,validation,0.25,Cancer,LR,0.9432869514061276
-MADClean,validation,1.0,Flights,MLP,0.9077158331968828
-MADClean-RL,validation,0.5,Beers,LR,0.04553088612664766
-MADClean,validation,0.25,Flights,MLP,0.9121297621829022
-MADClean,validation,0.1,NASA,LR,0.3395131681262578
-MADClean-RL,validation,dirty tuples,Hospital,MLP,0.8954221272442333
-MADClean,validation,0.1,Hospital,LR,0.8200121867042135
+MADClean,validation,1.0,Flights,MLP,0.9075631385946977
+MADClean-RL,validation,0.5,Beers,LR,0.04118375127273402
+MADClean,validation,0.25,Flights,MLP,0.9153948742402052
+MADClean,validation,0.1,NASA,LR,0.3444243579138668
+MADClean-RL,validation,dirty tuples,Hospital,MLP,0.8994157930167729
+MADClean,validation,0.1,Hospital,LR,0.8211427705767328
 MADClean,validation,0.5,Cancer,LR,0.9589978845283641
-MADClean-RL,validation,0.5,Soil,GBDT,0.9099023187450705
+MADClean-RL,validation,0.5,Soil,GBDT,0.9035473305384824
 MADClean,validation,0.1,Hospital,MLP,0.8984387840098974
-MADClean,validation,dirty tuples,Beers,SVM,0.017322111349373812
+MADClean,validation,dirty tuples,Beers,SVM,0.017321175425416616
 MADClean,validation,0.25,Soil,GBDT,0.8918964218831126
-MADClean,validation,0.25,Beers,MLP,0.0365821686210732
+MADClean,validation,0.25,Beers,MLP,0.04221352947232474
 MADClean-RL,validation,0.25,Hospital,MLP,0.8984387840098974
 MADClean-RL,validation,0.1,Hospital,MLP,0.8984387840098974
-MADClean-RL,validation,1.0,Hospital,MLP,0.8948479478565349
-MADClean-RL,validation,0.5,Hospital,LR,0.8242933237272859
-MADClean-RL,validation,0.25,Soil,GBDT,0.8909534885114873
-MADClean,validation,0.25,Beers,GBDT,0.10000596065954555
-MADClean,validation,0.25,Beers,LR,0.04404046101218501
+MADClean-RL,validation,1.0,Hospital,MLP,0.8994136518099315
+MADClean-RL,validation,0.5,Hospital,LR,0.8264336519818359
+MADClean-RL,validation,0.25,Soil,GBDT,0.8936283688214227
+MADClean,validation,0.25,Beers,GBDT,0.10451653010673574
+MADClean,validation,0.25,Beers,LR,0.04423309807304812
 MADClean,validation,dirty tuples,NASA,MLP,0.7599553623732479
 MADClean,validation,0.5,Flights,LR,0.451499921798987
 MADClean-RL,validation,dirty tuples,Hospital,GBDT,1.0
-MADClean-RL,validation,0.25,NASA,LR,0.48919070975502893
+MADClean-RL,validation,0.25,NASA,LR,0.4840609467759796
 MADClean,validation,0.5,NASA,LR,0.4841226302205439
-MADClean,validation,dirty tuples,Flights,MLP,0.9000939441861742
+MADClean,validation,dirty tuples,Flights,MLP,0.8806736978561807
 MADClean,validation,0.25,NASA,MLP,0.7807519970948816
-MADClean-RL,validation,dirty tuples,NASA,GBDT,0.5248289482448265
-MADClean-RL,validation,0.25,Cancer,GBDT,0.9838824217654691
-MADClean-RL,validation,dirty tuples,NASA,LR,0.4909764669391281
-MADClean-RL,validation,0.5,Flights,LR,0.4563487809346854
+MADClean-RL,validation,dirty tuples,NASA,GBDT,0.5039827388647872
+MADClean-RL,validation,0.25,Cancer,GBDT,0.9862923016701616
+MADClean-RL,validation,dirty tuples,NASA,LR,0.4856894724801973
+MADClean-RL,validation,0.5,Flights,LR,0.44859445701476836
 MADClean-RL,validation,0.1,Cancer,MLP,0.9812125663824559
-MADClean-RL,validation,0.25,Flights,LR,0.43867384466767817
+MADClean-RL,validation,0.25,Flights,LR,0.42682671441035275
 MADClean-RL,validation,0.5,Hospital,MLP,0.8971832796342337
-MADClean-RL,validation,dirty tuples,NASA,MLP,0.7526612107440762
-MADClean,validation,0.1,Soil,SVM,0.6402712901270581
-MADClean-RL,validation,0.25,Flights,MLP,0.948771709502099
-MADClean-RL,validation,0.5,Flights,MLP,0.9142742174855454
+MADClean-RL,validation,dirty tuples,NASA,MLP,0.7569248369765127
+MADClean,validation,0.1,Soil,SVM,0.655342324820793
+MADClean-RL,validation,0.25,Flights,MLP,0.9210558815459741
+MADClean-RL,validation,0.5,Flights,MLP,0.8957430902674748
 MADClean-RL,validation,0.1,Flights,GBDT,0.960909714508862
-MADClean-RL,validation,0.25,NASA,GBDT,0.5596422042848651
-MADClean-RL,validation,0.1,Soil,SVM,0.6280742670067304
-MADClean-RL,validation,1.0,Flights,MLP,0.9398395169839754
-MADClean-RL,validation,dirty tuples,Soil,LR,0.618674502209125
-MADClean-RL,validation,0.1,Beers,LR,0.032414027100474155
-MADClean-RL,validation,dirty tuples,Soil,SVM,0.6101369096698953
-MADClean-RL,validation,0.5,Beers,SVM,0.022282836960037637
-MADClean-RL,validation,0.1,NASA,LR,0.3661849647470219
+MADClean-RL,validation,0.25,NASA,GBDT,0.5561271761736415
+MADClean-RL,validation,0.1,Soil,SVM,0.6573507384353222
+MADClean-RL,validation,1.0,Flights,MLP,0.9368156938203929
+MADClean-RL,validation,dirty tuples,Soil,LR,0.6160015242603696
+MADClean-RL,validation,0.1,Beers,LR,0.03320977962835648
+MADClean-RL,validation,dirty tuples,Soil,SVM,0.6122577325384683
+MADClean-RL,validation,0.5,Beers,SVM,0.028187059007348386
+MADClean-RL,validation,0.1,NASA,LR,0.387672592460562
 MADClean,validation,dirty tuples,Flights,LR,0.451499921798987
-MADClean-RL,validation,0.25,Hospital,LR,0.8425669020008643
+MADClean-RL,validation,0.25,Hospital,LR,0.8211427705767328
 MADClean,validation,dirty tuples,Flights,SVM,0.44942638587851946
 MADClean,validation,0.1,Flights,GBDT,0.960909714508862
-MADClean-RL,validation,0.1,Soil,GBDT,0.8734366586476653
-MADClean-RL,validation,dirty tuples,Cancer,MLP,0.9746263138942991
+MADClean-RL,validation,0.1,Soil,GBDT,0.8643523337810789
+MADClean-RL,validation,dirty tuples,Cancer,MLP,0.9751237767696831
 MADClean,validation,dirty tuples,Cancer,MLP,0.9756135921093
 MADClean,validation,0.25,Cancer,SVM,0.9549725821682423
 MADClean,validation,0.5,Flights,SVM,0.4494263858785195
 MADClean-RL,validation,0.1,Cancer,SVM,0.959985155758151
-MADClean-RL,validation,1.0,NASA,GBDT,0.5669397684904908
-MADClean,validation,1.0,Soil,LR,0.8052766630998026
-MADClean,validation,dirty tuples,Soil,GBDT,0.8651585910671616
+MADClean-RL,validation,1.0,NASA,GBDT,0.5730332770741877
+MADClean,validation,1.0,Soil,LR,0.8093657322556903
+MADClean,validation,dirty tuples,Soil,GBDT,0.8685994587045086
 MADClean-RL,validation,0.25,Hospital,GBDT,1.0
-MADClean-RL,validation,0.1,Cancer,GBDT,0.9937198260851496
-MADClean,validation,0.1,Soil,LR,0.6958893275918677
-MADClean,validation,1.0,Flights,GBDT,1.0
-MADClean-RL,validation,0.1,NASA,MLP,0.7927063554407
-MADClean-RL,validation,0.1,Flights,SVM,0.4101333136798422
-MADClean,validation,0.1,Beers,GBDT,0.09653029299674289
+MADClean-RL,validation,0.1,Cancer,GBDT,0.9936517798941239
+MADClean,validation,0.1,Soil,LR,0.7059152196683298
+MADClean,validation,1.0,Flights,GBDT,0.9993815638352066
+MADClean-RL,validation,0.1,NASA,MLP,0.808605273747255
+MADClean-RL,validation,0.1,Flights,SVM,0.41065803872207335
+MADClean,validation,0.1,Beers,GBDT,0.09885712511419538
 MADClean,validation,0.25,Cancer,MLP,0.9812125663824559
 MADClean-RL,validation,1.0,Hospital,GBDT,1.0
 MADClean-RL,validation,dirty tuples,Hospital,LR,0.822277931711894
-MADClean,validation,0.1,NASA,SVM,0.32096289991495097
+MADClean,validation,0.1,NASA,SVM,0.32577941438741936
 MADClean,validation,0.1,Soil,GBDT,0.8604823436235397
 MADClean,validation,0.5,Hospital,GBDT,1.0
-MADClean-RL,validation,0.25,Cancer,SVM,0.9576416891613029
+MADClean-RL,validation,0.25,Cancer,SVM,0.9549725821682425
 MADClean-RL,validation,0.5,Hospital,SVM,0.976168263808578
-MADClean-RL,validation,0.5,Flights,SVM,0.450747488958865
-MADClean-RL,validation,0.5,NASA,LR,0.4954059166716691
-MADClean,validation,0.5,Flights,GBDT,0.9994463476244851
-MADClean-RL,validation,0.1,Soil,MLP,0.6135339375078456
+MADClean-RL,validation,0.5,Flights,SVM,0.44974603199353513
+MADClean-RL,validation,0.5,NASA,LR,0.4931324030222081
+MADClean,validation,0.5,Flights,GBDT,0.9973800540386049
+MADClean-RL,validation,0.1,Soil,MLP,0.46426030917682287
 MADClean,validation,0.25,NASA,LR,0.4841226302205439
-MADClean-RL,validation,0.25,Beers,LR,0.04057182202796901
+MADClean-RL,validation,0.25,Beers,LR,0.03841766840800092
 MADClean,validation,0.5,Hospital,SVM,0.976168263808578
-MADClean-RL,validation,1.0,Soil,MLP,0.8440955041636785
-MADClean-RL,validation,0.1,Beers,SVM,0.016519553968597434
-MADClean-RL,validation,0.5,Cancer,GBDT,0.9916999269926677
-MADClean-RL,validation,1.0,Flights,LR,0.4542245033639545
-MADClean-RL,validation,0.25,Soil,LR,0.7981718760836118
+MADClean-RL,validation,1.0,Soil,MLP,0.830820166334404
+MADClean-RL,validation,0.1,Beers,SVM,0.016098086859349072
+MADClean-RL,validation,0.5,Cancer,GBDT,0.9873284646060992
+MADClean-RL,validation,1.0,Flights,LR,0.4567440771713081
+MADClean-RL,validation,0.25,Soil,LR,0.7930540982182416
 MADClean,validation,0.25,Flights,LR,0.451499921798987
 MADClean,validation,0.25,Hospital,SVM,0.970185357825672
 MADClean,validation,1.0,Cancer,SVM,0.9876508337495618
 MADClean,validation,0.1,NASA,MLP,0.7865414869164274
-MADClean-RL,validation,dirty tuples,Flights,SVM,0.4444763246820167
-MADClean-RL,validation,0.1,NASA,GBDT,0.537712950849094
+MADClean-RL,validation,dirty tuples,Flights,SVM,0.4381753333537781
+MADClean-RL,validation,0.1,NASA,GBDT,0.5375813991833475
 MADClean,validation,0.25,Flights,GBDT,0.9882497989473734
-MADClean-RL,validation,dirty tuples,Flights,MLP,0.9002210081040629
-MADClean-RL,validation,0.5,Cancer,LR,0.9560440052678646
-MADClean-RL,validation,0.1,Soil,LR,0.6718474291437438
-MADClean-RL,validation,dirty tuples,Soil,MLP,0.5825912560601175
-MADClean-RL,validation,dirty tuples,NASA,SVM,0.46915059149435184
-MADClean-RL,validation,dirty tuples,Cancer,LR,0.9664389709891424
+MADClean-RL,validation,dirty tuples,Flights,MLP,0.8887908318053356
+MADClean-RL,validation,0.5,Cancer,LR,0.9618697277433932
+MADClean-RL,validation,0.1,Soil,LR,0.7055011005701003
+MADClean-RL,validation,dirty tuples,Soil,MLP,0.48729568672556206
+MADClean-RL,validation,dirty tuples,NASA,SVM,0.45920030963486597
+MADClean-RL,validation,dirty tuples,Cancer,LR,0.9674755695026122
 MADClean-RL,validation,0.25,Cancer,LR,0.9432869514061276
 MADClean,validation,0.25,Hospital,MLP,0.8984387840098974
-MADClean-RL,validation,0.25,NASA,MLP,0.8096549590674936
-MADClean-RL,validation,dirty tuples,Flights,LR,0.44410117131504917
-MADClean,validation,0.25,Soil,MLP,0.7742634126846806
+MADClean-RL,validation,0.25,NASA,MLP,0.8178860358097816
+MADClean-RL,validation,dirty tuples,Flights,LR,0.4291731152146234
+MADClean,validation,0.25,Soil,MLP,0.7758511620944851
 MADClean,validation,1.0,Cancer,LR,0.9703640734202881
 MADClean,validation,0.25,Hospital,GBDT,1.0
 MADClean,validation,0.1,Cancer,GBDT,0.9936517798941239
-MADClean,validation,1.0,Hospital,LR,0.8178502814829774
+MADClean,validation,1.0,Hospital,LR,0.8206414280538271
 MADClean-RL,validation,1.0,Flights,GBDT,1.0
-MADClean,validation,1.0,Soil,SVM,0.8159143799986884
-MADClean-RL,validation,dirty tuples,Soil,GBDT,0.8692940929740068
-MADClean-RL,validation,0.1,Hospital,LR,0.8200121867042135
-MADClean-RL,validation,1.0,Cancer,GBDT,0.9895493531494467
+MADClean,validation,1.0,Soil,SVM,0.8172780070789933
+MADClean-RL,validation,dirty tuples,Soil,GBDT,0.8781186918103625
+MADClean-RL,validation,0.1,Hospital,LR,0.8211427705767328
+MADClean-RL,validation,1.0,Cancer,GBDT,0.9896173993404722
 MADClean-RL,validation,0.5,Cancer,MLP,0.981815285385359
-MADClean-RL,validation,0.5,NASA,SVM,0.4734221617563085
+MADClean-RL,validation,0.5,NASA,SVM,0.4823000533795973
 MADClean,validation,0.1,Hospital,SVM,0.9738360305852557
-MADClean,validation,0.25,Soil,SVM,0.7712441652753393
-MADClean,validation,0.5,Beers,SVM,0.023397431777491512
+MADClean,validation,0.25,Soil,SVM,0.7715933326419826
+MADClean,validation,0.5,Beers,SVM,0.023200780925274635
 MADClean-RL,validation,0.5,Cancer,SVM,0.9709262901481283
-MADClean,validation,1.0,Beers,SVM,0.02205399557740589
+MADClean,validation,1.0,Beers,SVM,0.022335588831686157
 MADClean,validation,1.0,Cancer,GBDT,0.989670075145673
-MADClean,validation,0.1,Flights,MLP,0.8981053241263909
+MADClean,validation,0.1,Flights,MLP,0.882318434262611
 MADClean,validation,1.0,Cancer,MLP,0.9864981045633762
 MADClean-RL,validation,0.1,Cancer,LR,0.9427891368112543
-MADClean,validation,0.5,Beers,MLP,0.04952059537094989
+MADClean,validation,0.5,Beers,MLP,0.049499513081752995
 MADClean-RL,validation,1.0,Cancer,MLP,0.9869955674387602
-MADClean-RL,validation,1.0,Cancer,LR,0.9640306860252009
-MADClean-RL,validation,1.0,NASA,MLP,0.8315419118091879
-MADClean-RL,validation,0.5,Soil,MLP,0.8340362669699711
-MADClean,validation,0.5,Soil,SVM,0.8067611551877293
-MADClean-RL,validation,0.5,NASA,GBDT,0.5611591652942961
+MADClean-RL,validation,1.0,Cancer,LR,0.9676285337605979
+MADClean-RL,validation,1.0,NASA,MLP,0.8059747159123952
+MADClean-RL,validation,0.5,Soil,MLP,0.8306270105573589
+MADClean,validation,0.5,Soil,SVM,0.8059541735922244
+MADClean-RL,validation,0.5,NASA,GBDT,0.5672384928502043
 MADClean,validation,dirty tuples,NASA,SVM,0.44777800969976367
-MADClean,validation,dirty tuples,Soil,SVM,0.6093849590675654
+MADClean,validation,dirty tuples,Soil,SVM,0.6122577325384682
 MADClean,validation,1.0,Beers,MLP,0.06217804300652372
 MADClean,validation,0.5,NASA,MLP,0.7947706338707671
 MADClean-RL,validation,0.25,Hospital,SVM,0.9701853578256721
-MADClean-RL,validation,0.25,Flights,SVM,0.4401898168357485
-MADClean,validation,0.1,Beers,SVM,0.01661186480066682
-MADClean,validation,dirty tuples,Beers,GBDT,0.09779156662690085
+MADClean-RL,validation,0.25,Flights,SVM,0.44704615537033643
+MADClean,validation,0.1,Beers,SVM,0.016219647760422368
+MADClean,validation,dirty tuples,Beers,GBDT,0.10647872435930394
 MADClean,validation,dirty tuples,Cancer,SVM,0.9696391832570338
-MADClean-RL,validation,dirty tuples,Beers,SVM,0.012368625391992955
+MADClean-RL,validation,dirty tuples,Beers,SVM,0.017226992375835533
 MADClean-RL,validation,1.0,Hospital,SVM,0.9738360305852557
-MADClean,validation,0.5,Soil,LR,0.8120127405277323
-MADClean,validation,dirty tuples,Beers,MLP,0.028933305075761032
-MADClean,validation,0.5,Flights,MLP,0.8867311132153173
-MADClean,validation,dirty tuples,Beers,LR,0.02037396738001912
-MADClean,validation,1.0,Beers,GBDT,0.10754239766395013
-MADClean,validation,1.0,NASA,GBDT,0.5337995730184848
-MADClean-RL,validation,1.0,Beers,MLP,0.056748115700141454
-MADClean,validation,0.25,NASA,SVM,0.36595165383340406
-MADClean,validation,dirty tuples,Soil,LR,0.618674502209125
-MADClean,validation,0.25,Soil,LR,0.7917492234793864
-MADClean,validation,0.5,Beers,LR,0.04404046101218503
-MADClean,validation,0.1,NASA,GBDT,0.5123787998271775
+MADClean,validation,0.5,Soil,LR,0.8119865430654635
+MADClean,validation,dirty tuples,Beers,MLP,0.027276253122066895
+MADClean,validation,0.5,Flights,MLP,0.8769413565480214
+MADClean,validation,dirty tuples,Beers,LR,0.02293516947598621
+MADClean,validation,1.0,Beers,GBDT,0.10523134437703596
+MADClean,validation,1.0,NASA,GBDT,0.5314709577628114
+MADClean-RL,validation,1.0,Beers,MLP,0.057131835507786645
+MADClean,validation,0.25,NASA,SVM,0.37831453743276605
+MADClean,validation,dirty tuples,Soil,LR,0.6160015242603697
+MADClean,validation,0.25,Soil,LR,0.7911596224923754
+MADClean,validation,0.5,Beers,LR,0.04423309807304813
+MADClean,validation,0.1,NASA,GBDT,0.4995883924124467
 MADClean,validation,dirty tuples,Cancer,GBDT,0.9831437393204316
-MADClean-RL,validation,0.5,Flights,GBDT,0.9994463476244854
-MADClean,validation,1.0,Soil,GBDT,0.9056713037866139
-MADClean-RL,validation,1.0,Soil,SVM,0.8166735975364712
+MADClean-RL,validation,0.5,Flights,GBDT,0.997380054038605
+MADClean,validation,1.0,Soil,GBDT,0.9059056959258167
+MADClean-RL,validation,1.0,Soil,SVM,0.8172780070789933
 MADClean,validation,0.5,Soil,GBDT,0.9024423762107779
-MADClean-RL,validation,1.0,Soil,GBDT,0.9106282869507151
-MADClean-RL,validation,0.25,NASA,SVM,0.4642462637694304
-MADClean,validation,1.0,Hospital,MLP,0.893122388744611
-MADClean-RL,validation,0.25,Beers,SVM,0.025007834057215447
-MADClean-RL,validation,0.1,Flights,MLP,0.9116043619025285
-MADClean-RL,validation,0.5,Beers,GBDT,0.09902706822000511
-MADClean-RL,validation,0.25,Beers,MLP,0.038292666460162494
-MADClean-RL,validation,1.0,Hospital,LR,0.8178502814829773
-MADClean,validation,0.25,Beers,SVM,0.02392816611643059
+MADClean-RL,validation,1.0,Soil,GBDT,0.9134542865220121
+MADClean-RL,validation,0.25,NASA,SVM,0.4602157688353928
+MADClean,validation,1.0,Hospital,MLP,0.8980281972218481
+MADClean-RL,validation,0.25,Beers,SVM,0.031922793471303466
+MADClean-RL,validation,0.1,Flights,MLP,0.900817926754436
+MADClean-RL,validation,0.5,Beers,GBDT,0.09993500535566903
+MADClean-RL,validation,0.25,Beers,MLP,0.04176631087460116
+MADClean-RL,validation,1.0,Hospital,LR,0.8206414280538269
+MADClean,validation,0.25,Beers,SVM,0.022365766086816497
 MADClean-RL,validation,1.0,Cancer,SVM,0.9876508337495616
-MADClean,validation,0.1,Flights,LR,0.4051062050717657
-MADClean,validation,dirty tuples,NASA,GBDT,0.4796822830085494
-MADClean-RL,validation,dirty tuples,Beers,LR,0.018636785138429587
-MADClean,validation,dirty tuples,Hospital,MLP,0.8956070724049612
-MADClean,validation,0.5,Beers,GBDT,0.1004612138107756
-MADClean,validation,0.1,Soil,MLP,0.22139031192944458
-MADClean,validation,0.1,Flights,SVM,0.4079812537309097
+MADClean,validation,0.1,Flights,LR,0.38659260296239345
+MADClean,validation,dirty tuples,NASA,GBDT,0.4700359982946087
+MADClean-RL,validation,dirty tuples,Beers,LR,0.02938443634995
+MADClean,validation,dirty tuples,Hospital,MLP,0.8984016620904226
+MADClean,validation,0.5,Beers,GBDT,0.099963289735763
+MADClean,validation,0.1,Soil,MLP,0.21717370224268306
+MADClean,validation,0.1,Flights,SVM,0.40679839424616165
 MADClean,validation,1.0,Beers,LR,0.04647073676706423
 MADClean,validation,0.25,Flights,SVM,0.44942638587851946
-MADClean-RL,validation,0.5,Soil,SVM,0.8069520510153411
+MADClean-RL,validation,0.5,Soil,SVM,0.8057228584469452
 MADClean-RL,validation,0.1,Hospital,SVM,0.9738360305852557
-MADClean-RL,validation,dirty tuples,Hospital,SVM,0.9755441503334007
-MADClean-RL,validation,0.5,Beers,MLP,0.046440845121646146
+MADClean-RL,validation,dirty tuples,Hospital,SVM,0.9732119171100783
+MADClean-RL,validation,0.5,Beers,MLP,0.04795349914305022
 MADClean,validation,dirty tuples,Hospital,LR,0.819360552794515
 MADClean,validation,1.0,Hospital,GBDT,1.0
-MADClean-RL,validation,1.0,NASA,SVM,0.4547070060058756
+MADClean-RL,validation,1.0,NASA,SVM,0.46352518982551755
 MADClean,validation,0.5,NASA,SVM,0.44790781862722456
-MADClean,validation,0.5,Soil,MLP,0.8333735990909762
-MADClean,validation,0.5,NASA,GBDT,0.5428144941271914
-MADClean,validation,0.1,Beers,LR,0.03711029433637272
-MADClean-RL,validation,0.1,Beers,MLP,0.04391882477112082
+MADClean,validation,0.5,Soil,MLP,0.8163033204049751
+MADClean,validation,0.5,NASA,GBDT,0.5459146895840322
+MADClean,validation,0.1,Beers,LR,0.0368671904390566
+MADClean-RL,validation,0.1,Beers,MLP,0.04354381856386741
 MADClean-RL,validation,0.1,Hospital,GBDT,1.0
 MADClean-RL,validation,0.25,Flights,GBDT,0.9882497989473733
-MADClean-RL,validation,dirty tuples,Cancer,GBDT,0.9826462764450477
+MADClean-RL,validation,dirty tuples,Cancer,GBDT,0.9811535163315979
 MADClean,validation,1.0,NASA,LR,0.4841226302205439
-MADClean,validation,0.25,Hospital,LR,0.8425669020008644
+MADClean,validation,0.25,Hospital,LR,0.8211427705767328
 MADClean,validation,1.0,Flights,SVM,0.4494263858785195
 MADClean,validation,dirty tuples,NASA,LR,0.4845460858731685
-MADClean-RL,validation,dirty tuples,Flights,GBDT,0.9840162433817996
-MADClean-RL,validation,1.0,Beers,LR,0.04689606671063762
-MADClean-RL,validation,dirty tuples,Cancer,SVM,0.9750292267346241
+MADClean-RL,validation,dirty tuples,Flights,GBDT,0.9740441894841668
+MADClean-RL,validation,1.0,Beers,LR,0.04412944391188788
+MADClean-RL,validation,dirty tuples,Cancer,SVM,0.9722383302828873
 MADClean,validation,0.1,Cancer,SVM,0.959985155758151
 MADClean-RL,validation,0.5,Hospital,GBDT,1.0
 MADClean,validation,dirty tuples,Cancer,LR,0.9674755695026122
 MADClean,validation,0.1,Cancer,MLP,0.9812125663824559
-MADClean-RL,validation,0.5,Soil,LR,0.8036986157413416
-MADClean-RL,validation,0.1,Beers,GBDT,0.09667455160617172
-MADClean,validation,0.25,Cancer,GBDT,0.9867542649804982
-MADClean-RL,validation,1.0,Soil,LR,0.8065916218276324
+MADClean-RL,validation,0.5,Soil,LR,0.8115075467163412
+MADClean-RL,validation,0.1,Beers,GBDT,0.10053598511545452
+MADClean,validation,0.25,Cancer,GBDT,0.9910353487062641
+MADClean-RL,validation,1.0,Soil,LR,0.8087896635769741
 MADClean,validation,0.5,Hospital,MLP,0.8971832796342339
-MADClean-RL,validation,0.5,NASA,MLP,0.8054255488253349
-MADClean,validation,dirty tuples,Soil,MLP,0.539706924242125
+MADClean-RL,validation,0.5,NASA,MLP,0.8111730924997115
+MADClean,validation,dirty tuples,Soil,MLP,0.5472685729351755
 MADClean,validation,0.5,Cancer,MLP,0.981317822509975
 MADClean,validation,dirty tuples,Hospital,GBDT,1.0
-MADClean-RL,validation,1.0,Flights,SVM,0.4658015964279725
+MADClean-RL,validation,1.0,Flights,SVM,0.4510586549769609
 MADClean,validation,0.5,Cancer,SVM,0.9709262901481283
 MADClean-RL,validation,0.25,Cancer,MLP,0.9812125663824559
 MADClean,validation,1.0,Hospital,SVM,0.9738360305852556
-MADClean-RL,validation,1.0,Beers,GBDT,0.10768634823283663
-MADClean-RL,validation,1.0,NASA,LR,0.4943163454869131
-MADClean,validation,0.5,Hospital,LR,0.8264336519818359
-MADClean-RL,validation,dirty tuples,Beers,GBDT,0.10046549159883211
-MADClean,validation,dirty tuples,Flights,GBDT,0.9907877639195979
-MADClean,validation,1.0,Soil,MLP,0.8304115995505109
-MADClean-RL,validation,dirty tuples,Beers,MLP,0.03128188016573413
+MADClean-RL,validation,1.0,Beers,GBDT,0.1082890302354192
+MADClean-RL,validation,1.0,NASA,LR,0.4960264288368987
+MADClean,validation,0.5,Hospital,LR,0.8209839165321006
+MADClean-RL,validation,dirty tuples,Beers,GBDT,0.09641434076220246
+MADClean,validation,dirty tuples,Flights,GBDT,0.9740441894841668
+MADClean,validation,1.0,Soil,MLP,0.8299830756864554
+MADClean-RL,validation,dirty tuples,Beers,MLP,0.02160419572282753
 MADClean,validation,1.0,NASA,MLP,0.8059747159123951
-MADClean-RL,validation,0.1,Flights,LR,0.4079413903577291
-MADClean-RL,validation,1.0,Beers,SVM,0.028513971785061237
-MADClean-RL,validation,0.25,Beers,GBDT,0.11414792246200352
-MADClean,validation,0.5,Cancer,GBDT,0.9895731956759057
+MADClean-RL,validation,0.1,Flights,LR,0.37759406765069553
+MADClean-RL,validation,1.0,Beers,SVM,0.02970354707651542
+MADClean-RL,validation,0.25,Beers,GBDT,0.10294721192653418
+MADClean,validation,0.5,Cancer,GBDT,0.9900553634797555
 MADClean,validation,0.1,Cancer,LR,0.9427891368112545
-MADClean-RL,validation,0.25,Soil,SVM,0.7749793188016847
+MADClean-RL,validation,0.25,Soil,SVM,0.7730246317762068
 MADClean,validation,0.1,Hospital,GBDT,1.0
-MADClean-RL,validation,0.1,NASA,SVM,0.2785510837919562
+MADClean-RL,validation,0.1,NASA,SVM,0.2769401248910493

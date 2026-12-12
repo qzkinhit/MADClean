@@ -12,13 +12,13 @@ VARIANTS = ('dp', 'appr', 'rl')
 METHODS = dict(dp='MADClean', appr='MADClean-appr', rl='MADClean-RL')
 CLEANERS = ('activeclean', 'boostclean', 'comet', 'diana', 'diffprep', 'holoclean', 'horizon',
             'learn2clean', 'llm', 'mlimputer', 'saga', 'simpleimputer', 'uniclean')
-FEEDBACK = ('activeclean', 'boostclean', 'comet', 'diana', 'diffprep', 'learn2clean', 'saga')
+FEEDBACK = ('activeclean', 'boostclean', 'comet', 'diffprep', 'learn2clean', 'saga')
 PAPER_INPUTS = ROOT / 'data' / 'selection'
 
 
-def load(name, cache_dir=CACHE, sources=None, exclude=()):
-    if sources is not None or exclude:
-        D = build(name, sources, exclude)
+def load(name, cache_dir=CACHE, sources=None, exclude=(), *, use_domains=True):
+    if sources is not None or exclude or not use_domains:
+        D = build(name, sources, exclude, use_domains=use_domains)
     else:
         path = cache_dir / (name + '.npz')
         if not path.exists():
@@ -57,18 +57,23 @@ def fit_model(task, model, X, y, scaler, table_size, table_classes, seed):
     return adapter.fit(X[fit], (y[fit] - shift) / scale), shift, scale
 
 
+def primary_score(task, truth, prediction):
+    if task == 'classification':
+        return f1_score(truth, prediction, average='macro', zero_division=0)
+    return r2_score(truth, prediction)
+
+
 def scores(task, model, X, y, X0, X_val, y_val, X_test, y_test, seed):
     if np.isfinite(y).sum() < 10 or len(np.unique(y[np.isfinite(y)])) < 2:
         return -1e9, -1e9
     adapter, shift, scale = fit_model(task, model, X, y, Standardizer(X0), len(X0), class_count(task, y_val), seed)
-    if task == 'classification':
-        return tuple(f1_score(b, adapter.predict(A), average='macro', zero_division=0) for A, b in ((X_val, y_val), (X_test, y_test)))
-    return tuple(r2_score(b, adapter.predict(A) * scale + shift) for A, b in ((X_val, y_val), (X_test, y_test)))
+    return tuple(primary_score(task, b, adapter.predict(A) * scale + shift)
+                 for A, b in ((X_val, y_val), (X_test, y_test)))
 
 
-def run(task, problem, model, variant, seed, X_val, y_val, X_test, y_test, **options):
+def run(task, problem, model, variant, seed, X_val, y_val, X_test, y_test, *, guide=None, **options):
     config = MADCleanConfig(variant=variant, task=task, model_family=model, random_state=seed, **options)
-    X, y, _ = MADCleanPipeline(config).select(problem, X_val, y_val)
+    X, y, _ = MADCleanPipeline(config).select(problem, *(guide or (X_val, y_val)))
     X0, y0 = problem['X0'], problem['y0']
     return [scores(task, model, U, v, X0, X_val, y_val, X_test, y_test, seed) for U, v in ((X0, y0), (X, y))]
 
@@ -83,7 +88,8 @@ def main():
     source_options = parser.add_mutually_exclusive_group()
     source_options.add_argument('--without', choices=('cleaners', 'feedback_cleaners'))
     source_options.add_argument('--sources', nargs='+', choices=CLEANERS)
-    source_options.add_argument('--paper-input', action='store_true', help='use the paper selection problem')
+    source_options.add_argument('--paper-input', action='store_true',
+                                help='use the paper selection problem for full clean validation')
     parser.add_argument('--rho', type=float, default=defaults.budget_q_ratio, help='budget ratio for defects and exposure')
     parser.add_argument('--cost', type=float, default=defaults.budget_c_ratio, help='cost budget as a share of deleting all suspicious tuples')
     parser.add_argument('--validation-share', type=float, default=1.)
@@ -98,13 +104,12 @@ def main():
     sources = () if args.without == 'cleaners' else args.sources
     exclude = FEEDBACK if args.without == 'feedback_cleaners' else ()
     cache_dir = args.cache_dir
-    if args.paper_input:
+    use_domains = not exclude and args.validation_share == 1 and not args.dirty_validation
+    if args.paper_input and use_domains:
         cache_dir = PAPER_INPUTS
         if not (cache_dir / (args.dataset + '.npz')).is_file():
             parser.error('no paper selection problem for ' + args.dataset)
-        if args.dirty_validation:
-            parser.error('use raw inputs for dirty validation')
-    task, problem, D = load(args.dataset, cache_dir, sources, exclude)
+    task, problem, D = load(args.dataset, cache_dir, sources, exclude, use_domains=use_domains)
     options = dict(budget_q_ratio=args.rho, budget_r_ratio=args.rho, budget_c_ratio=args.cost, gains=args.gains)
     X, y = np.vstack((D['X_val'], D['X_test'])), np.concatenate((D['y_val'], D['y_test']))
     guide = held_out_dirty(args.dataset) if args.dirty_validation else (X, y)
@@ -125,8 +130,9 @@ def main():
     methods = ('Dirty table', METHODS[args.variant])
     for k, (val, test) in enumerate(divisions(len(D['y_val']), len(y), args.divisions)):
         seeds = range(args.seeds) if k == 0 else (0,)
-        results = [run(task, problem, args.model, args.variant, seed, *validation(val, seed if k == 0 else k - 1),
-                       X[test], y[test], **options) for seed in seeds]
+        # Score every selection on the full clean division.
+        results = [run(task, problem, args.model, args.variant, seed, X[val], y[val], X[test], y[test],
+                       guide=validation(val, seed if k == 0 else k - 1), **options) for seed in seeds]
         for method, (val_score, test_score) in zip(methods, np.mean(results, axis=0)):
             rows.append(dict(dataset=dataset_name(args.dataset), model=args.model.upper(), method=method,
                              division=k, validation=val_score, test=test_score))

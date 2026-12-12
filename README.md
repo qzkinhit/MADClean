@@ -77,7 +77,7 @@ python experiments/render_paper.py --output paper_artifacts
 | Figure 7 (e) to (h) | `running_time.csv` |
 | Section 7.2, column-wise search and ensembles | `trainings` lists the training budgets of the column-wise search, three for the published division and one for each other division. |
 | Section 7.3, accuracy of the gains | `gain_check.csv` |
-| Section 7.5, built-in repairs on all tasks | `builtin_repairs.csv` |
+| Section 7.5, built-in repairs on all tasks | `builtin_repairs.csv`, and `factorial.csv` for the comparison of whole tables and tuple-by-tuple selection with built-in repairs or all cleaners |
 
 ## Running the experiments
 
@@ -104,9 +104,14 @@ python experiments/run_benchmark.py --dataset nasa --model svm --variant rl --co
 python experiments/run_benchmark.py --dataset nasa --model svm --variant rl --paper-input --cost 0.1 --gains consistency \
   --output runs/nasa-cost-10-consistency.csv
 python experiments/run_benchmark.py --dataset nasa --model svm --variant rl --rho 0.3 --output runs/nasa-rho-03.csv
+python experiments/run_benchmark.py --dataset nasa --model svm --variant rl --without feedback_cleaners --dirty-validation \
+  --output runs/nasa-dirty-validation.csv
 
 # Figure 7 (e) to (h)
 python experiments/run_scaling.py --dataset skin --tuples 1000000 --variant dp --output runs/skin-1000000.csv
+
+# Section 7.5: the best whole table from built-in repairs, chosen on validation data
+python experiments/run_whole_table.py --dataset nasa --model lr --output runs/nasa-lr-whole.csv
 
 # Section 7.2 and Section 7.3
 python experiments/run_alternatives.py --dataset flights --model lr --method column --cache-dir data/selection \
@@ -115,7 +120,7 @@ python experiments/run_alternatives.py --dataset flights --model svm --method bo
 python experiments/run_gain_check.py --dataset cancer --model gbdt --output runs/cancer-gbdt-gains.csv
 ```
 
-The datasets are `adult`, `beers`, `cancer`, `flights`, `har`, `hospital`, `factory`, `soccer`, `bike`, `mercedes`, `nasa` and `soil`, and the models are `svm`, `lr`, `gbdt` and `mlp`. With `--paper-input`, `run_benchmark.py` reads the selection problems in `data/selection/` instead of building them from `data/raw/`.
+The datasets are `adult`, `beers`, `cancer`, `flights`, `har`, `hospital`, `factory`, `soccer`, `bike`, `mercedes`, `nasa` and `soil`, and the models are `svm`, `lr`, `gbdt` and `mlp`. With `--paper-input`, `run_benchmark.py` reads the selection problems in `data/selection/` instead of building them from `data/raw/`. Figure 7 (c) uses `--without feedback_cleaners` with `--validation-share` or `--dirty-validation`. These runs take candidates only from the built-in repairs and from the cleaners that use no validation data, and their rules keep the dependencies and constraints without value ranges and value sets.
 
 Run `python experiments/build_problems.py` to rebuild the cached problems after changing the raw inputs. The builder aligns each cleaner output by `index` and includes it only if it covers every training tuple. It fills missing feature values in cleaner outputs with the training column means before standardization. HAR uses the original activity labels for every cleaner.
 

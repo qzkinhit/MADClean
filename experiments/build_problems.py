@@ -11,7 +11,7 @@ import numpy as np
 import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from madclean import MADCleanConfig, MADCleanPipeline
+from madclean import MADCleanConfig, MADCleanPipeline, RuleSpec
 DATASETS = ('adult', 'beers', 'cancer', 'factory', 'flights', 'har', 'hospital', 'soccer', 'bike', 'mercedes', 'nasa', 'soil')
 DATASET_NAMES = {'har': 'HAR', 'nasa': 'NASA'}
 CACHE = ROOT / 'data' / 'benchmark'
@@ -102,7 +102,7 @@ def write_csv(path, rows):
             writer.writerows(rows)
 
 
-def build(name, sources=None, exclude=()):
+def build(name, sources=None, exclude=(), *, use_domains=True):
     folder = ROOT / 'data/raw' / name
     config = json.loads((folder / 'config.json').read_text())
     dirty = read(folder / 'train_dirty.csv.gz')
@@ -121,8 +121,13 @@ def build(name, sources=None, exclude=()):
         # Fill missing cleaner features with training means before standardization.
         outputs.append(encode(table))
         order.append(cleaner)
-    pipeline = MADCleanPipeline(MADCleanConfig(task=config['task'], rules_path=str(folder / 'rules.txt')))
-    problem = pipeline.build(X, y, external_candidates=[o[0] for o in outputs], external_labels=[o[1] for o in outputs],
+    rules = RuleSpec.from_file(folder / 'rules.txt', encode.features, encode.label)
+    if not use_domains:
+        # Only ranges and value sets come from the clean validation tuples.
+        rules.bounds.clear()
+        rules.domains.clear()
+    pipeline = MADCleanPipeline(MADCleanConfig(task=config['task']))
+    problem = pipeline.build(X, y, rule_spec=rules, external_candidates=[o[0] for o in outputs], external_labels=[o[1] for o in outputs],
                              raw_features=dirty[encode.features].to_numpy(), cat_col_indices=set(encode.categorical), missing_mask=~np.isfinite(X),
                              feature_names=encode.features, label_name=encode.label, raw_labels=dirty[encode.label].to_numpy())
     problem['names'] = [order[int(n[6:])] if n.startswith('source') else n for n in problem['names']]

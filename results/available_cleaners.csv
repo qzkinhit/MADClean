@@ -1,9 +1,9 @@
 part,method,value,mean score
-choice,Best cleaner,dirty tuples,0.5957176376368519
-choice,Best cleaner,0.1,0.5784073684817667
-choice,Best cleaner,0.25,0.5978465961357126
-choice,Best cleaner,0.5,0.5962173759285186
-choice,Best cleaner,1,0.5948653701135586
+choice,Best cleaner,dirty tuples,0.5960238696285293
+choice,Best cleaner,0.1,0.5778945280453163
+choice,Best cleaner,0.25,0.5964765317867555
+choice,Best cleaner,0.5,0.5951428313876792
+choice,Best cleaner,1,0.5935309499032362
 sources,Best cleaner,0,0.5472708594717247
 sources,Best cleaner,3,0.5790656113249893
 sources,Best cleaner,6,0.6191653747449344
