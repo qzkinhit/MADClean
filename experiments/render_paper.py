@@ -85,9 +85,9 @@ def write_tables(root, out):
     table.to_csv(out / 'table-10.csv', index=False, float_format='%.3f')
 
 
-def panel(fig, grid, i, title, **options):
+def panel(fig, grid, i, title, letter=None, **options):
     ax = fig.add_subplot(grid[i // 4, i % 4], **options)
-    ax.set_title(f'({chr(97 + i)}) {title}', loc='left', fontsize=10)
+    ax.set_title(f'({letter or chr(97 + i)}) {title}', loc='left', fontsize=10)
     if options.get('projection') != 'polar':
         ax.grid(axis='y', alpha=.25)
         ax.set_axisbelow(True)
@@ -215,8 +215,8 @@ def controlled(root, out):
 
     labels = ['Mean', 'Variance', 'Features', 'Tuples', 'Target mean', 'Target variance']
     fields = ['feature_mean', 'feature_variance', 'features', 'tuples', 'target_mean', 'target_variance']
-    for i, dataset in enumerate(('Cancer', 'NASA'), 6):
-        ax = panel(fig, grid, i, f'Statistics, {dataset}', projection='polar')
+    for i, (dataset, letter) in enumerate((('Cancer', 'f'), ('NASA', 'g')), 6):
+        ax = panel(fig, grid, i, f'Statistics, {dataset}', letter=letter, projection='polar')
         reference = chars.loc[(dataset, CLEAN), fields].to_numpy(float)
         floor = np.array([1., 1e-9, 1e-9, 1e-9, 1., 1e-9])
         scale = np.maximum(np.abs(reference), floor)
@@ -245,7 +245,7 @@ def scaling(root, out):
     a.set_xlabel('Available cleaners')
 
     b = panel(fig, grid, 1, 'Score vs. cost budget')
-    for m, group in budgets.groupby('method'):
+    for m, group in budgets[~budgets['method'].str.contains('consistency')].groupby('method'):
         b.plot(range(len(COSTS)), group.set_index('cost budget')['mean score'].reindex(COSTS), 'o-', label=m)
     b.set_xticks(range(len(COSTS)), [f'{v * 100:g}' for v in COSTS])
     b.set_xlabel('Cost budget (%)')
@@ -287,7 +287,7 @@ def scaling(root, out):
     left = np.zeros(len(largest))
     for stage in ('candidates', 'gains', 'selection', 'retraining'):
         width = 100 * largest[stage] / largest['seconds']
-        g.barh(range(len(largest)), width, left=left, label=stage.capitalize())
+        g.barh(range(len(largest)), width, left=left, label='Other' if stage == 'selection' else stage.capitalize())
         left += width
     g.set_yticks(range(len(largest)), [f'{q.dataset}, {q.variant}' for q in largest.itertuples()], fontsize=7)
     g.set_xlim(0, 100)
