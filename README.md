@@ -1,6 +1,12 @@
 # MADClean
 
-MADClean cleans a training table for the model that will be trained on it. Existing cleaners and built-in operators propose repairs, and MADClean decides for every suspicious tuple whether to keep it, repair it, delete it or neutralize an unreliable attribute. The decision maximizes the estimated gain of the model under budgets for the remaining defects, the defects in influential tuples and the number of modified cells.
+MADClean cleans a training table for the model that will be trained on it. Imputers, rule engines and learned cleaners generate repairs, but no single cleaner is best for every table and every model. MADClean treats these cleaners as a query optimizer treats physical operators. For every suspicious tuple, it chooses among the repairs of all available cleaners, its own built-in repairs, the deletion of the tuple and the neutralization of an unreliable attribute. The choice maximizes the gain of the model, estimated on the representation that the model has learned, under budgets for the remaining defects, the defects in influential tuples and the number of modified cells.
+
+- Repair selection is equivalent to the three-dimensional multiple-choice knapsack problem. Linear programming duality gives every budget a price, every suspicious tuple a bill of its gain and charges, and every selection an upper bound on the optimum. However large the table is, the relaxation leaves at most three tuples undecided, so with budgets that grow with the table it is nearly tight on large tables.
+- On 12 public benchmark tables and four model families, the three solvers take the first three mean ranks among 18 methods, and a greedy selection over one million tuples takes about two seconds.
+- Built-in repairs chosen tuple by tuple already outperform the best single cleaner on average, and classifiers trained on the output of MADClean reach a higher mean F1 than those trained on the clean tables.
+
+The repository contains the code, the data and the results behind every experiment of the paper "MADClean: Budgeted Tuple-Level Repair Selection for Model-Aware Data Cleaning".
 
 Three solvers are available.
 
@@ -73,9 +79,9 @@ python experiments/render_paper.py --output paper_artifacts
 | Figure 5 (a) to (d) | `benchmark_tables.csv` |
 | Figure 5 (e) to (h) | `selection_problems.csv` |
 | Figure 6 | `data_quality.csv` and `data_characteristics.csv` |
-| Figure 7 (a) to (d) | `available_cleaners.csv`, `cost_budgets.csv` and `parameters.csv`. `run_cost_budgets.py` produces every line of Figure 7 (b), and `--gains consistency` gives the consistency score of Section 7.5. |
+| Figure 7 (a) to (d) | `available_cleaners.csv`, `cost_budgets.csv` and `parameters.csv`. `run_cost_budgets.py` produces every line of Figure 7 (b), and `--gains consistency` gives the model-agnostic score of Section 7.5. |
 | Figure 7 (e) to (h) | `running_time.csv` |
-| Section 7.2, column-wise search and ensembles | `trainings` lists the training budgets of the column-wise search, three for the published division and one for each other division. |
+| Section 7.2, column-wise search and ensembles | `alternatives.csv`, whose column `trainings` lists the training budgets of the column-wise search, three for the published division and one for each other division. |
 | Section 7.3, accuracy of the gains | `gain_check.csv` |
 | Section 7.5, built-in repairs on all tasks | `builtin_repairs.csv`, and `factorial.csv` for the comparison of whole tables and tuple-by-tuple selection with built-in repairs or all cleaners |
 
