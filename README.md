@@ -137,7 +137,7 @@ For column search, `--trainings` takes a shared budget or eight budgets in order
 
 ## Baselines
 
-The cleaner outputs in `data/raw/*/cleaners/` were produced with the baseline runners of the [DemandClean repository](https://github.com/qzkinhit/DemandClean), which also holds the prompt, the requests and the responses of the LLM baseline. ActiveClean and Comet ask for clean training values in their original setting. Here `experiments/baselines/automatic_answers.py` lets the automatic cleaner with the highest mean validation score among the cleaners that read no clean training data answer these queries, so that only Raha+Baran and RetClean read clean training data. The runners call the following implementations.
+The cleaner outputs in `data/raw/*/cleaners/` were produced with the baseline runners of the [DemandClean repository](https://github.com/qzkinhit/DemandClean), which also holds the prompt, the requests and the responses of the LLM baseline. ActiveClean and Comet ask for clean training values in their original setting. Here `experiments/baselines/automatic_answers.py` lets the automatic cleaner with the highest mean validation score among the cleaners that keep every training tuple and read no clean training data answer these queries, so that only Raha+Baran and RetClean read clean training data. The runners call the following implementations.
 
 | Method | Implementation |
 | --- | --- |
@@ -150,7 +150,7 @@ The cleaner outputs in `data/raw/*/cleaners/` were produced with the baseline ru
 | Diana | authors' code, https://github.com/camillasancricca/diana-repo |
 | Saga | `topk_cleaning` of Apache SystemDS 3.2.0 |
 | UniClean | code of the UniClean authors |
-| ActiveClean, Comet | implementations of the published algorithms, whose queries for clean values the automatic cleaner with the best validation score answers |
+| ActiveClean, Comet | implementations of the published algorithms, with their queries for clean values answered as described above |
 | Horizon | implementation of the published algorithm |
 | LLM | Claude Opus 4.8, prompting adapted from Narayan et al. (PVLDB 2022) |
 | Mean/Mode, ML-Imputer | scikit-learn imputers |

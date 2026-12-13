@@ -1,9 +1,9 @@
 """ActiveClean and Comet without clean training data.
 
-In their original setting, both methods ask for the clean values of the training data: ActiveClean for the records
-that it selects, and Comet for the erroneous cells of the features that it cleans. Here the automatic cleaner with the
-highest mean validation score among the cleaners that read no clean training data answers these queries, so neither
-method reads a clean training value. The functions call the implementations in the baselines folder of the DemandClean
+In their original setting, ActiveClean asks for the clean values of the records that it selects, and Comet asks for the
+clean values of the erroneous cells of the features that it cleans. Here the automatic cleaner with the highest mean
+validation score among the cleaners that keep every training tuple and read no clean training data answers these
+queries, so neither method reads a clean training value. The functions call the implementations in the baselines folder of the DemandClean
 repository (https://github.com/qzkinhit/DemandClean), which is passed as `baselines_dir`.
 """
 import sys
